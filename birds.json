@@ -13,7 +13,7 @@
   "id": "egyptian-vulture",
   "name": "Egyptian Vulture",
   "date": "2026-11-29",
-  "place": "13th-floor balcony",
+  "place": "The 13th Floor, Bengaluru",
   "country": "India"
  },
  "fields": {
@@ -953,10 +953,10 @@
    "name": "Egyptian Vulture",
    "scientific_name": "Neophron percnopterus",
    "description": "A small, globally endangered vulture with dirty-white plumage, black flight feathers and a bare yellow face — famous for using stones to crack open eggs.",
-   "notes": "A pair seen at lunch from the 13th floor.",
+   "notes": "Seen at lunch at The 13th Floor restaurant.",
    "first_spotted": {
     "date": "2026-11-29",
-    "place": "13th-floor balcony",
+    "place": "The 13th Floor, Bengaluru",
     "country": "India"
    },
    "countries": [
@@ -965,7 +965,7 @@
    "sightings": [
     {
      "date": "2026-11-29",
-     "place": "13th-floor balcony",
+     "place": "The 13th Floor, Bengaluru",
      "country": "India"
     }
    ],
