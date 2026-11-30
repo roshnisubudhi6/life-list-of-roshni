@@ -357,17 +357,17 @@ function render(){
  const yrs=Object.keys(yc).filter(y=>y!=='—').sort();
  $('#foot').textContent=yrs.length?yrs.map(y=>y+': '+yc[y]+' lifers').join('  ·  '):'';
 }
-$('#grid').addEventListener('click',e=>{const c=e.target.closest('.card');if(c)openBird(c.dataset.id)});
+$('#grid').addEventListener('click',e=>{const c=e.target.closest('.card');if(c)openBird(c.dataset.id,false,'card')});
 $('#q').addEventListener('input',render);$('#sort').addEventListener('change',render);
 $('#chips').addEventListener('click',e=>{const c=e.target.closest('.chip');if(c){CTRY=c.dataset.c;render()}});
-$('#latest').addEventListener('click',()=>openBird($('#latest').dataset.id));
+$('#latest').addEventListener('click',()=>openBird($('#latest').dataset.id,false,'latest_lifer'));
 
 /* ---------- detail ---------- */
 let CUR=null,LIGHT=null;
-function openBird(id,editing){const b=BIRDS.find(x=>x.id===id);if(!b)return;CUR=b;$('#modal').classList.add('open');document.body.style.overflow='hidden';editing?showForm(b):showDetail(b);try{sessionStorage.setItem('llr-open',id)}catch(e){}if(!editing){document.title=b.name+' · Life list of Roshni';try{if(location.hash!=='#'+id)history.replaceState(null,'','#'+id)}catch(e){}}}
+function openBird(id,editing,src){const b=BIRDS.find(x=>x.id===id);if(!b)return;if(!editing){try{document.dispatchEvent(new CustomEvent('birdopen',{detail:{id:b.id,name:b.name,source:src||'other'}}))}catch(e){}}CUR=b;$('#modal').classList.add('open');document.body.style.overflow='hidden';editing?showForm(b):showDetail(b);try{sessionStorage.setItem('llr-open',id)}catch(e){}if(!editing){document.title=b.name+' · Life list of Roshni';try{if(location.hash!=='#'+id)history.replaceState(null,'','#'+id)}catch(e){}}}
 function closeModal(){$('#modal').classList.remove('open');document.body.style.overflow='';CUR=null;document.title='Life list of Roshni';try{if(location.hash)history.replaceState(null,'',location.pathname+location.search)}catch(e){}try{sessionStorage.removeItem('llr-open')}catch(e){}}
-function fromHash(){let id='';try{id=decodeURIComponent(location.hash.slice(1))}catch(e){}if(id&&BIRDS.some(b=>b.id===id)){if(!CUR||CUR.id!==id)openBird(id)}else if(!id&&CUR)closeModal()}
-window.addEventListener('hashchange',fromHash);setTimeout(fromHash,0);
+function fromHash(){let id='';try{id=decodeURIComponent(location.hash.slice(1))}catch(e){}if(id&&BIRDS.some(b=>b.id===id)){if(!CUR||CUR.id!==id)openBird(id,false,'link')}else if(!id&&CUR)closeModal()}
+window.addEventListener('hashchange',fromHash);if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',fromHash);else setTimeout(fromHash,0);
 $('#modal').addEventListener('click',e=>{if(e.target.id==='modal')closeModal()});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){if($('#light').classList.contains('open'))closeLight();else if(CUR||$('#modal').classList.contains('open'))closeModal()}});
 function showDetail(b){
@@ -451,11 +451,12 @@ if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>drawRing($
  if(typeof gtag!=="function")return;
  var send=function(n,p){try{gtag("event",n,p||{})}catch(e){}};
  document.addEventListener("click",function(e){
-  var c=e.target.closest&&e.target.closest(".card");if(c){send("open_bird",{bird_name:c.getAttribute("aria-label")||""});return}
+  if(e.target.closest&&e.target.closest(".card"))return;
   var ch=e.target.closest&&e.target.closest(".chip");if(ch){send("filter_country",{country:ch.dataset.c||"All countries"});return}
   if(e.target.closest&&e.target.closest("#latest")){var v=document.querySelector("#latest .v");send("open_latest_lifer",{bird_name:v?v.textContent:""});return}
   if(e.target.closest&&e.target.closest("#photos img")){var d=document.querySelector("#panel .dn");send("view_photo",{bird_name:d?d.textContent:""})}
  },true);
+ document.addEventListener("birdopen",function(e){var d=e.detail||{};send("open_bird",{bird_id:d.id||"",bird_name:d.name||"",open_source:d.source||"other"})});
  var s=document.getElementById("sort");if(s)s.addEventListener("change",function(){send("sort_birds",{sort:s.value})});
  var q=document.getElementById("q"),t;if(q)q.addEventListener("input",function(){clearTimeout(t);t=setTimeout(function(){var v=q.value.trim();if(v.length>1)send("search",{search_term:v})},1500)});
 })();

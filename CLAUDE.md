@@ -15,7 +15,9 @@ upload them to Claude storage.
   them by hand: `llms.txt`, `birds.json`, `sitemap.xml`, `robots.txt`, plus the meta description and
   the `<!--agent:head-->` / `<!--agent:body-->` blocks in `index.html`.
 - Google Analytics (ID `G-THEQJ9VJYJ`): the gtag tags in `<head>` and the
-  `<script id="analytics">` click tracking before `</body>`. Keep both as they are.
+  `<script id="analytics">` click tracking before `</body>`. Keep both as they are. Every bird
+  opening (card, latest lifer, #bird-id link) sends one `open_bird` event with `bird_id`,
+  `bird_name` and `open_source`, via the `birdopen` event that `openBird()` dispatches.
 
 ## Notion source
 - Data source: `collection://214f1a93-912c-80a2-aae6-000b48b907df` (database inside the
