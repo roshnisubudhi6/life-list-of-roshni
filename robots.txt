@@ -1,0 +1,6 @@
+# Everyone is welcome, including AI agents and assistants.
+# The easiest way to read this life list: /llms.txt (text) or /birds.json (data).
+User-agent: *
+Allow: /
+
+Sitemap: https://birds.roshnisubudhi.com/sitemap.xml

@@ -1,0 +1,3319 @@
+{
+ "title": "Life list of Roshni",
+ "url": "https://birds.roshnisubudhi.com/",
+ "description": "Roshni’s bird life list: 126 species seen across India, New Zealand and Singapore, with sighting dates, places and her own photos.",
+ "updated": "2026-11-30",
+ "species_count": 126,
+ "species_by_country": {
+  "India": 95,
+  "New Zealand": 28,
+  "Singapore": 4
+ },
+ "latest_lifer": {
+  "id": "egyptian-vulture",
+  "name": "Egyptian Vulture",
+  "date": "2026-11-29",
+  "place": "13th-floor balcony",
+  "country": "India"
+ },
+ "fields": {
+  "first_spotted": "Earliest dated sighting (the day the species became a 'lifer').",
+  "sightings[].date": "YYYY-MM-DD, or YYYY-MM / YYYY when only the month or year is known, or empty.",
+  "photos": "Roshni's own photographs. Please credit 'Roshni Subudhi' and link to the site if reused."
+ },
+ "birds": [
+  {
+   "id": "albatross",
+   "name": "Albatross",
+   "scientific_name": "Diomedeidae",
+   "description": "Ocean wanderers with the longest wingspans of any bird, able to glide for hours over the Southern Ocean with barely a wingbeat.",
+   "notes": "Spotted this alongside a sperm whale in Kaikōura.",
+   "first_spotted": {
+    "date": "2026-03-13",
+    "place": "Kaikōura, New Zealand",
+    "country": "New Zealand"
+   },
+   "countries": [
+    "New Zealand"
+   ],
+   "sightings": [
+    {
+     "date": "2026-03-13",
+     "place": "Kaikōura, New Zealand",
+     "country": "New Zealand"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/albatross-1.jpg"
+   ]
+  },
+  {
+   "id": "ashy-prinia",
+   "name": "Ashy Prinia",
+   "scientific_name": "Prinia socialis",
+   "description": "A tiny, loud warbler with an ash-grey back and a long cocked tail; its sharp ‘zeet-zeet’ rings from garden hedges.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2026-06-30",
+    "place": "Saul Kere",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2026-06-30",
+     "place": "Saul Kere",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/ashy-prinia-1.jpg"
+   ]
+  },
+  {
+   "id": "asian-green-bee-eater",
+   "name": "Asian Green Bee-eater",
+   "scientific_name": "Merops orientalis",
+   "description": "A slender emerald jewel that sallies out from wires to snap up bees mid-air, then beats them against its perch before swallowing.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2025-12-28",
+    "place": "Anandam World City",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2026-10-26",
+     "place": "Ambience Nature, Raipur",
+     "country": "India"
+    },
+    {
+     "date": "2025-12-28",
+     "place": "Anandam World City",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/asian-green-bee-eater-1.jpg",
+    "https://birds.roshnisubudhi.com/photos/asian-green-bee-eater-2.jpg",
+    "https://birds.roshnisubudhi.com/photos/asian-green-bee-eater-3.jpg"
+   ]
+  },
+  {
+   "id": "asian-openbill",
+   "name": "Asian Openbill",
+   "scientific_name": "Anastomus oscitans",
+   "description": "A small stork named for the gap between its mandibles — the perfect tool for prising open apple snails.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2025-10-16",
+    "place": "",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2025-10-16",
+     "place": "",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/asian-openbill-1.jpg",
+    "https://birds.roshnisubudhi.com/photos/asian-openbill-2.jpg"
+   ]
+  },
+  {
+   "id": "australian-magpie",
+   "name": "Australian Magpie",
+   "scientific_name": "Gymnorhina tibicen",
+   "description": "A bold black-and-white songbird introduced to New Zealand, famous for its rich, flute-like carolling at dawn.",
+   "notes": "No photo of this one yet.",
+   "first_spotted": {
+    "date": "2026-10-03",
+    "place": "New Zealand",
+    "country": "New Zealand"
+   },
+   "countries": [
+    "New Zealand"
+   ],
+   "sightings": [
+    {
+     "date": "2026-10-03",
+     "place": "New Zealand",
+     "country": "New Zealand"
+    }
+   ],
+   "photos": []
+  },
+  {
+   "id": "bay-backed-shrike",
+   "name": "Bay-backed Shrike",
+   "scientific_name": "Lanius vittatus",
+   "description": "A small shrike with a maroon back and a black bandit mask; it impales prey on thorns like a tiny butcher’s larder.",
+   "notes": "My first proper birdwatching session, in Hoskote.",
+   "first_spotted": {
+    "date": "2026-10-03",
+    "place": "Hoskote",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2026-10-03",
+     "place": "Hoskote",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/bay-backed-shrike-1.jpg",
+    "https://birds.roshnisubudhi.com/photos/bay-backed-shrike-2.jpg"
+   ]
+  },
+  {
+   "id": "baya-weaver",
+   "name": "Baya Weaver",
+   "scientific_name": "Ploceus philippinus",
+   "description": "The architect of Indian fields: males weave hanging, bottle-shaped nests from strips of grass and palm leaf.",
+   "notes": "Watched them nesting.",
+   "first_spotted": {
+    "date": "2026-07-19",
+    "place": "",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2026-07-19",
+     "place": "",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/baya-weaver-1.jpg",
+    "https://birds.roshnisubudhi.com/photos/baya-weaver-2.jpg"
+   ]
+  },
+  {
+   "id": "black-drongo",
+   "name": "Black Drongo",
+   "scientific_name": "Dicrurus macrocercus",
+   "description": "A glossy black, fork-tailed bird that sits on wires and fence posts, boldly chasing off crows and even raptors.",
+   "notes": "Clearest sighting came only after a year, at Muthanallur Lake.",
+   "first_spotted": {
+    "date": "2026-07-19",
+    "place": "Muthanallur Lake",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2026-07-19",
+     "place": "Muthanallur Lake",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/black-drongo-1.jpg"
+   ]
+  },
+  {
+   "id": "black-kite",
+   "name": "Black Kite",
+   "scientific_name": "Milvus migrans",
+   "description": "India’s most familiar city raptor, recognisable by its shallow forked tail as it circles lazily over rooftops.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2026-02-04",
+    "place": "Bengaluru",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2026-02-04",
+     "place": "Bengaluru",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/black-kite-1.jpg",
+    "https://birds.roshnisubudhi.com/photos/black-kite-2.jpg"
+   ]
+  },
+  {
+   "id": "black-swan",
+   "name": "Black Swan",
+   "scientific_name": "Cygnus atratus",
+   "description": "An all-black swan from Australia with a scarlet bill, now at home on New Zealand’s lakes; its white flight feathers show only in flight.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2026-03-10",
+    "place": "Franz Josef, New Zealand",
+    "country": "New Zealand"
+   },
+   "countries": [
+    "New Zealand"
+   ],
+   "sightings": [
+    {
+     "date": "2026-03-10",
+     "place": "Franz Josef, New Zealand",
+     "country": "New Zealand"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/black-swan-1.jpg"
+   ]
+  },
+  {
+   "id": "black-billed-gull",
+   "name": "Black-billed Gull",
+   "scientific_name": "Chroicocephalus bulleri",
+   "description": "One of the world’s most threatened gulls, found only in New Zealand and nesting on braided South Island riverbeds.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2026-03-06",
+    "place": "Queenstown, New Zealand",
+    "country": "New Zealand"
+   },
+   "countries": [
+    "New Zealand"
+   ],
+   "sightings": [
+    {
+     "date": "2026-03-06",
+     "place": "Queenstown, New Zealand",
+     "country": "New Zealand"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/black-billed-gull-1.jpg"
+   ]
+  },
+  {
+   "id": "black-crowned-night-heron",
+   "name": "Black-crowned Night Heron",
+   "scientific_name": "Nycticorax nycticorax",
+   "description": "A stocky, short-necked heron with a black cap and ruby eyes, mostly active at dusk and croaking ‘quark’ as it flies.",
+   "notes": "Seen in breeding plumage at Mayfair Lagoon, Bhubaneswar.",
+   "first_spotted": {
+    "date": "2025-12-28",
+    "place": "DBH Lake, Bhubaneswar",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2025-12-28",
+     "place": "DBH Lake, Bhubaneswar",
+     "country": "India"
+    },
+    {
+     "date": "",
+     "place": "Mayfair Lagoon, Bhubaneswar",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/black-crowned-night-heron-1.jpg",
+    "https://birds.roshnisubudhi.com/photos/black-crowned-night-heron-2.jpg",
+    "https://birds.roshnisubudhi.com/photos/black-crowned-night-heron-3.jpg",
+    "https://birds.roshnisubudhi.com/photos/black-crowned-night-heron-4.jpg",
+    "https://birds.roshnisubudhi.com/photos/black-crowned-night-heron-5.jpg"
+   ]
+  },
+  {
+   "id": "black-headed-ibis",
+   "name": "Black-headed Ibis",
+   "scientific_name": "Threskiornis melanocephalus",
+   "description": "A white ibis with a bare black head and neck and a long down-curved bill, often probing paddy fields and lake edges in small flocks.",
+   "notes": "Black neck and head; the down-curved beak and legs are black too. Though called a wetland species, it forages in all sorts of natural and man-made habitats, and nests only during the rainy season.",
+   "first_spotted": {
+    "date": "2025-06-16",
+    "place": "Kaikondrahalli Lake, Sarjapur Road",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2025-06-16",
+     "place": "Kaikondrahalli Lake, Sarjapur Road",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/black-headed-ibis-1.jpg"
+   ]
+  },
+  {
+   "id": "black-hooded-oriole",
+   "name": "Black-hooded Oriole",
+   "scientific_name": "Oriolus xanthornus",
+   "description": "A brilliant golden bird with a jet-black hood and a pink bill; its liquid whistles carry through leafy gardens.",
+   "notes": "Spotted twice in Mayfair.",
+   "first_spotted": {
+    "date": "2026-02-18",
+    "place": "Mayfair, Bhubaneswar",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2026-02-18",
+     "place": "Mayfair, Bhubaneswar",
+     "country": "India"
+    }
+   ],
+   "photos": []
+  },
+  {
+   "id": "black-winged-stilt",
+   "name": "Black-winged Stilt",
+   "scientific_name": "Himantopus himantopus",
+   "description": "An elegant black-and-white wader on absurdly long pink legs, which trail far behind its tail in flight.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2025-12-12",
+    "place": "Saul Kere, Bengaluru",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2025-12-12",
+     "place": "Saul Kere, Bengaluru",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/black-winged-stilt-1.jpg",
+    "https://birds.roshnisubudhi.com/photos/black-winged-stilt-2.jpg"
+   ]
+  },
+  {
+   "id": "blue-tailed-bee-eater",
+   "name": "Blue-tailed Bee-eater",
+   "scientific_name": "Merops philippinus",
+   "description": "A slim green bee-eater with a chestnut throat and a sky-blue rump and tail, hawking dragonflies over water in graceful loops.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2026-11-22",
+    "place": "Kukkarahalli Lake, Mysore",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2026-11-22",
+     "place": "Kukkarahalli Lake, Mysore",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/blue-tailed-bee-eater-1.jpg"
+   ]
+  },
+  {
+   "id": "brahminy-kite",
+   "name": "Brahminy Kite",
+   "scientific_name": "Haliastur indus",
+   "description": "A handsome chestnut raptor with a clean white head and breast, sacred to Vishnu and usually found near water.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2025-12-13",
+    "place": "Lalbagh Botanical Garden",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2025-12-13",
+     "place": "Lalbagh Botanical Garden",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/brahminy-kite-1.jpg",
+    "https://birds.roshnisubudhi.com/photos/brahminy-kite-2.jpg",
+    "https://birds.roshnisubudhi.com/photos/brahminy-kite-3.jpg"
+   ]
+  },
+  {
+   "id": "bronze-winged-jacana",
+   "name": "Bronze-winged Jacana",
+   "scientific_name": "Metopidius indicus",
+   "description": "A lily-trotter whose enormously long toes spread its weight so it can walk on floating leaves; a white eyebrow cuts across its glossy black head.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2025-12-12",
+    "place": "Saul Kere",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2025-12-12",
+     "place": "Saul Kere",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/bronze-winged-jacana-1.jpg",
+    "https://birds.roshnisubudhi.com/photos/bronze-winged-jacana-2.jpg"
+   ]
+  },
+  {
+   "id": "brown-rock-chat",
+   "name": "Brown Rock Chat",
+   "scientific_name": "Oenanthe fusca",
+   "description": "A plain brown chat that loves old forts, rubble and buildings, flicking its tail as it hops between stones.",
+   "notes": "These birds love artificial structures, stone piles, rubble and open rocky ground — this construction yard with stacked wood and a backhoe was ideal habitat.",
+   "first_spotted": {
+    "date": "2026-10-28",
+    "place": "Ambience, Raipur",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2026-10-28",
+     "place": "Ambience, Raipur",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/brown-rock-chat-1.jpg",
+    "https://birds.roshnisubudhi.com/photos/brown-rock-chat-2.jpg",
+    "https://birds.roshnisubudhi.com/photos/brown-rock-chat-3.jpg"
+   ]
+  },
+  {
+   "id": "california-quail",
+   "name": "California Quail",
+   "scientific_name": "Callipepla californica",
+   "description": "A plump quail with a scaly belly and a comma-shaped topknot that bobs as it walks; introduced to New Zealand from America.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2026-03-08",
+    "place": "Wānaka, New Zealand",
+    "country": "New Zealand"
+   },
+   "countries": [
+    "New Zealand"
+   ],
+   "sightings": [
+    {
+     "date": "2026-03-08",
+     "place": "Wānaka, New Zealand",
+     "country": "New Zealand"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/california-quail-1.jpg"
+   ]
+  },
+  {
+   "id": "canada-goose",
+   "name": "Canada Goose",
+   "scientific_name": "Branta canadensis",
+   "description": "A big brown goose with a black neck and white chinstrap, introduced to New Zealand and now common on its lakes.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2026-03-14",
+    "place": "New Zealand",
+    "country": "New Zealand"
+   },
+   "countries": [
+    "New Zealand"
+   ],
+   "sightings": [
+    {
+     "date": "2026-03-14",
+     "place": "New Zealand",
+     "country": "New Zealand"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/canada-goose-1.jpg"
+   ]
+  },
+  {
+   "id": "chestnut-headed-bee-eater",
+   "name": "Chestnut-headed Bee-eater",
+   "scientific_name": "Merops leschenaulti",
+   "description": "A bee-eater of forest edges with a rich chestnut crown and a buttery-yellow throat, lacking the long tail streamers of its cousins.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2026-06-27",
+    "place": "Timber Yard, Dandeli",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2026-06-27",
+     "place": "Timber Yard, Dandeli",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/chestnut-headed-bee-eater-1.jpg"
+   ]
+  },
+  {
+   "id": "cinereous-tit",
+   "name": "Cinereous Tit",
+   "scientific_name": "Parus cinereus",
+   "description": "A busy black-capped acrobat with bright white cheeks, often hanging upside down to pick insects off twigs.",
+   "notes": "Also called the Asian Tit.",
+   "first_spotted": {
+    "date": "2026-06-30",
+    "place": "Saul Kere",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2026-06-30",
+     "place": "Saul Kere",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/cinereous-tit-1.jpg"
+   ]
+  },
+  {
+   "id": "common-cuckoo",
+   "name": "Common Cuckoo",
+   "scientific_name": "Cuculus canorus",
+   "description": "The original ‘cuckoo’: a grey, hawk-like migrant famous for laying its eggs in other birds’ nests.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2026-10-03",
+    "place": "Hoskote",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2026-10-03",
+     "place": "Hoskote",
+     "country": "India"
+    }
+   ],
+   "photos": []
+  },
+  {
+   "id": "common-flameback",
+   "name": "Common Flameback",
+   "scientific_name": "Dinopium javanense",
+   "description": "A golden-backed woodpecker with a flaming red crest, drumming its way up tree trunks in pairs.",
+   "notes": "Third sighting, at Ranganathittu Bird Sanctuary, and finally managed to take photos.",
+   "first_spotted": {
+    "date": "2025-10",
+    "place": "Chikmagalur",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2026-11-24",
+     "place": "Ranganathittu Bird Sanctuary",
+     "country": "India"
+    },
+    {
+     "date": "2026-06-28",
+     "place": "Dandeli",
+     "country": "India"
+    },
+    {
+     "date": "2025-10",
+     "place": "Chikmagalur",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/common-flameback-1.jpg"
+   ]
+  },
+  {
+   "id": "common-hawk-cuckoo",
+   "name": "Common Hawk-cuckoo",
+   "scientific_name": "Hierococcyx varius",
+   "description": "The ‘brain-fever bird’, whose maddening rising call fills Indian summers; it looks remarkably like a shikra.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2025-12-12",
+    "place": "Saul Kere",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2025-12-12",
+     "place": "Saul Kere",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/common-hawk-cuckoo-1.jpg",
+    "https://birds.roshnisubudhi.com/photos/common-hawk-cuckoo-2.jpg"
+   ]
+  },
+  {
+   "id": "common-iora",
+   "name": "Common Iora",
+   "scientific_name": "Aegithina tiphia",
+   "description": "A small, bright yellow-and-green songbird with white-barred black wings, often heard whistling from the canopy before it is seen.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2026-11-21",
+    "place": "Ranganathittu Bird Sanctuary",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2026-11-21",
+     "place": "Ranganathittu Bird Sanctuary",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/common-iora-1.jpg"
+   ]
+  },
+  {
+   "id": "common-kingfisher",
+   "name": "Common Kingfisher",
+   "scientific_name": "Alcedo atthis",
+   "description": "A sparrow-sized flash of electric blue and orange that plunges headfirst into still water for small fish.",
+   "notes": "Its name says Common, but it’s uncommon to find — and smaller than the other kingfishers usually seen in India.",
+   "first_spotted": {
+    "date": "2025-10-16",
+    "place": "DBH Lake",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2025-10-16",
+     "place": "DBH Lake",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/common-kingfisher-1.jpg",
+    "https://birds.roshnisubudhi.com/photos/common-kingfisher-2.jpg"
+   ]
+  },
+  {
+   "id": "common-moorhen",
+   "name": "Common Moorhen",
+   "scientific_name": "Gallinula chloropus",
+   "description": "A dark waterbird with a red forehead shield and a yellow-tipped bill, nervously flicking its white undertail as it swims.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2026-02-22",
+    "place": "Mullur Lake",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2026-02-22",
+     "place": "Mullur Lake",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/common-moorhen-1.jpg"
+   ]
+  },
+  {
+   "id": "common-tailorbird",
+   "name": "Common Tailorbird",
+   "scientific_name": "Orthotomus sutorius",
+   "description": "A tiny green warbler with a rusty cap and a cocked tail that sews leaves together with plant fibre to make its nest.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2026-01-25",
+    "place": "Saul Kere",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2026-01-25",
+     "place": "Saul Kere",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/common-tailorbird-1.jpg"
+   ]
+  },
+  {
+   "id": "coppersmith-barbet",
+   "name": "Coppersmith Barbet",
+   "scientific_name": "Psilopogon haemacephalus",
+   "description": "A small green barbet with a crimson forehead, named for its endless metallic ‘tuk-tuk-tuk’, like a coppersmith hammering metal.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2026-02-22",
+    "place": "Mullur Lake",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2026-11-23",
+     "place": "Mysore",
+     "country": "India"
+    },
+    {
+     "date": "2026-02-22",
+     "place": "Mullur Lake",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/coppersmith-barbet-1.jpg",
+    "https://birds.roshnisubudhi.com/photos/coppersmith-barbet-2.jpg",
+    "https://birds.roshnisubudhi.com/photos/coppersmith-barbet-3.jpg"
+   ]
+  },
+  {
+   "id": "crested-serpent-eagle",
+   "name": "Crested Serpent Eagle",
+   "scientific_name": "Spilornis cheela",
+   "description": "A broad-winged forest eagle with a yellow face and a puffy black-and-white crest, specialising in hunting snakes.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2026-06-30",
+    "place": "Dandeli",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2026-06-30",
+     "place": "Dandeli",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/crested-serpent-eagle-1.jpg"
+   ]
+  },
+  {
+   "id": "eastern-red-rumped-swallow",
+   "name": "Eastern Red-rumped Swallow",
+   "scientific_name": "Cecropis daurica",
+   "description": "A blue-black swallow with a rusty rump and nape and finely streaked buff underparts, often seen gliding low over fields and building mud nests under bridges.",
+   "notes": "First spotted just before entering Ranganathittu Bird Sanctuary.",
+   "first_spotted": {
+    "date": "2026-11-24",
+    "place": "Ranganathittu Bird Sanctuary",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2026-11-24",
+     "place": "Ranganathittu Bird Sanctuary",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/eastern-red-rumped-swallow-1.jpg"
+   ]
+  },
+  {
+   "id": "egret",
+   "name": "Egret",
+   "scientific_name": "Ardeidae",
+   "description": "A graceful all-white heron, stalking the shallows on long dark legs and spearing fish with a dagger-sharp bill.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2025-10-12",
+    "place": "",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2025-10-12",
+     "place": "",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/egret-1.jpg",
+    "https://birds.roshnisubudhi.com/photos/egret-2.jpg"
+   ]
+  },
+  {
+   "id": "egyptian-vulture",
+   "name": "Egyptian Vulture",
+   "scientific_name": "Neophron percnopterus",
+   "description": "A small, globally endangered vulture with dirty-white plumage, black flight feathers and a bare yellow face — famous for using stones to crack open eggs.",
+   "notes": "A pair seen at lunch from the 13th floor.",
+   "first_spotted": {
+    "date": "2026-11-29",
+    "place": "13th-floor balcony",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2026-11-29",
+     "place": "13th-floor balcony",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/egyptian-vulture-1.jpg"
+   ]
+  },
+  {
+   "id": "eurasian-blackbird",
+   "name": "Eurasian Blackbird",
+   "scientific_name": "Turdus merula",
+   "description": "A glossy black thrush with an orange bill, introduced to New Zealand, where its mellow song fills gardens at dusk.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2026-03-08",
+    "place": "Wānaka, New Zealand",
+    "country": "New Zealand"
+   },
+   "countries": [
+    "New Zealand"
+   ],
+   "sightings": [
+    {
+     "date": "2026-03-08",
+     "place": "Wānaka, New Zealand",
+     "country": "New Zealand"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/eurasian-blackbird-1.jpg"
+   ]
+  },
+  {
+   "id": "eurasian-coot",
+   "name": "Eurasian Coot",
+   "scientific_name": "Fulica atra",
+   "description": "A round, sooty waterbird with a gleaming white bill and forehead shield, often diving and squabbling on lakes.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2026-08-03",
+    "place": "",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2026-08-03",
+     "place": "",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/eurasian-coot-1.jpg"
+   ]
+  },
+  {
+   "id": "eurasian-spoonbill",
+   "name": "Eurasian Spoonbill",
+   "scientific_name": "Platalea leucorodia",
+   "description": "An all-white wader with a flat, spoon-tipped bill that it sweeps side to side through shallow water to catch prey.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2026-11-21",
+    "place": "Ranganathittu Bird Sanctuary",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2026-11-21",
+     "place": "Ranganathittu Bird Sanctuary",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/eurasian-spoonbill-1.jpg"
+   ]
+  },
+  {
+   "id": "eurasian-wryneck",
+   "name": "Eurasian Wryneck",
+   "scientific_name": "Jynx torquilla",
+   "description": "A bark-patterned relative of woodpeckers that twists its neck like a snake to startle predators.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2026-10-03",
+    "place": "Hoskote",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2026-10-03",
+     "place": "Hoskote",
+     "country": "India"
+    }
+   ],
+   "photos": []
+  },
+  {
+   "id": "european-greenfinch",
+   "name": "European Greenfinch",
+   "scientific_name": "Chloris chloris",
+   "description": "A chunky olive-green finch with yellow wing flashes and a pale, nut-cracking bill, introduced to New Zealand from Europe.",
+   "notes": "Photographed both male and female.",
+   "first_spotted": {
+    "date": "2026-03-14",
+    "place": "New Zealand",
+    "country": "New Zealand"
+   },
+   "countries": [
+    "New Zealand"
+   ],
+   "sightings": [
+    {
+     "date": "2026-03-14",
+     "place": "New Zealand",
+     "country": "New Zealand"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/european-greenfinch-1.jpg"
+   ]
+  },
+  {
+   "id": "european-roller",
+   "name": "European Roller",
+   "scientific_name": "Coracias garrulus",
+   "description": "A turquoise-and-chestnut migrant that passes through India each autumn between Europe and Africa.",
+   "notes": "A migratory bird, passing through India right now.",
+   "first_spotted": {
+    "date": "2026-10-03",
+    "place": "Hoskote",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2026-10-03",
+     "place": "Hoskote",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/european-roller-1.jpg",
+    "https://birds.roshnisubudhi.com/photos/european-roller-2.jpg"
+   ]
+  },
+  {
+   "id": "glossy-ibis",
+   "name": "Glossy Ibis",
+   "scientific_name": "Plegadis falcinellus",
+   "description": "From afar it looks black, but in sunlight its plumage shimmers bronze, maroon and green.",
+   "notes": "Glossy ibises are water birds.",
+   "first_spotted": {
+    "date": "2025-06-16",
+    "place": "Kaikondrahalli Lake, Sarjapur Road",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2025-06-16",
+     "place": "Kaikondrahalli Lake, Sarjapur Road",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/glossy-ibis-1.jpg",
+    "https://birds.roshnisubudhi.com/photos/glossy-ibis-2.jpg"
+   ]
+  },
+  {
+   "id": "great-cormorant",
+   "name": "Great Cormorant",
+   "scientific_name": "Phalacrocorax carbo",
+   "description": "The largest cormorant, a powerful underwater fisher that perches with its wings held wide to dry.",
+   "notes": "Famous for the ‘Titanic pose’. In early breeding season it develops fine white plumes on the head and neck, plus a white patch on each thigh.",
+   "first_spotted": {
+    "date": "2025-06-16",
+    "place": "Kaikondrahalli Lake, Sarjapur Road",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2026-08-25",
+     "place": "DBH Lake",
+     "country": "India"
+    },
+    {
+     "date": "2025-06-16",
+     "place": "Kaikondrahalli Lake, Sarjapur Road",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/great-cormorant-1.jpg",
+    "https://birds.roshnisubudhi.com/photos/great-cormorant-2.jpg",
+    "https://birds.roshnisubudhi.com/photos/great-cormorant-3.jpg"
+   ]
+  },
+  {
+   "id": "greater-coucal",
+   "name": "Greater Coucal",
+   "scientific_name": "Centropus sinensis",
+   "description": "A big, crow-like cuckoo with glossy black plumage, chestnut wings and ruby eyes; its deep, booming 'coop-coop-coop' carries far.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2025",
+    "place": "",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2025",
+     "place": "",
+     "country": "India"
+    }
+   ],
+   "photos": []
+  },
+  {
+   "id": "green-sandpiper",
+   "name": "Green Sandpiper",
+   "scientific_name": "Tringa ochropus",
+   "description": "A dark, olive-brown sandpiper that bursts up from muddy edges with a ringing 'tlueet', flashing a bright white rump.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2026-11-22",
+    "place": "Kukkarahalli Lake, Mysore",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2026-11-22",
+     "place": "Kukkarahalli Lake, Mysore",
+     "country": "India"
+    }
+   ],
+   "photos": []
+  },
+  {
+   "id": "grey-gerygone",
+   "name": "Grey Gerygone",
+   "scientific_name": "Gerygone igata",
+   "description": "A tiny grey-brown warbler, New Zealand's riroriro, whose long, wistful trilling song is a sign of spring; it has a red eye and white tips to its tail.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2026-03-10",
+    "place": "Franz Josef, New Zealand",
+    "country": "New Zealand"
+   },
+   "countries": [
+    "New Zealand"
+   ],
+   "sightings": [
+    {
+     "date": "2026-03-10",
+     "place": "Franz Josef, New Zealand",
+     "country": "New Zealand"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/grey-gerygone-1.jpg"
+   ]
+  },
+  {
+   "id": "grey-heron",
+   "name": "Grey Heron",
+   "scientific_name": "Ardea cinerea",
+   "description": "A tall, patient grey heron with a black plume trailing from its head — the classic statue of the lake shore.",
+   "notes": "A bird of wetlands — lakes, rivers, ponds, marshes and the sea coast. It feeds mostly on aquatic creatures, standing motionless by the water or stalking prey through the shallows.",
+   "first_spotted": {
+    "date": "2025-06-16",
+    "place": "Kaikondrahalli Lake, Sarjapur Road",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2025-06-16",
+     "place": "Kaikondrahalli Lake, Sarjapur Road",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/grey-heron-1.jpg"
+   ]
+  },
+  {
+   "id": "grey-wagtail",
+   "name": "Grey Wagtail",
+   "scientific_name": "Motacilla cinerea",
+   "description": "A slim winter visitor with a lemon-yellow belly and an endlessly bobbing tail, usually found beside running streams.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2025-10-04",
+    "place": "Chikmagalur",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2025-10-04",
+     "place": "Chikmagalur",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/grey-wagtail-1.jpg"
+   ]
+  },
+  {
+   "id": "grey-headed-swamphen",
+   "name": "Grey-headed Swamphen",
+   "scientific_name": "Porphyrio poliocephalus",
+   "description": "A big purple-blue rail with a massive red bill and shield, clambering through reeds on long red legs.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2026-11-14",
+    "place": "",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2026-11-14",
+     "place": "",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/grey-headed-swamphen-1.jpg"
+   ]
+  },
+  {
+   "id": "house-sparrow",
+   "name": "House Sparrow",
+   "scientific_name": "Passer domesticus",
+   "description": "The cheerful bird that has followed people around the world; males wear a grey cap and a black bib.",
+   "notes": "Photographed both male and female.",
+   "first_spotted": {
+    "date": "2026-10-04",
+    "place": "New Zealand",
+    "country": "New Zealand"
+   },
+   "countries": [
+    "New Zealand"
+   ],
+   "sightings": [
+    {
+     "date": "2026-10-04",
+     "place": "New Zealand",
+     "country": "New Zealand"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/house-sparrow-1.jpg",
+    "https://birds.roshnisubudhi.com/photos/house-sparrow-2.jpg"
+   ]
+  },
+  {
+   "id": "indian-golden-oriole",
+   "name": "Indian Golden Oriole",
+   "scientific_name": "Oriolus kundoo",
+   "description": "A brilliant golden bird with a black eye-stripe, more often heard than seen as it whistles from the canopy.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2026-02-16",
+    "place": "Olde Resort, Bengaluru",
+    "country": "India"
+   },
+   "countries": [
+    "India",
+    "Singapore"
+   ],
+   "sightings": [
+    {
+     "date": "2026-02-28",
+     "place": "",
+     "country": "India"
+    },
+    {
+     "date": "2026-02-16",
+     "place": "Olde Resort, Bengaluru",
+     "country": "India"
+    },
+    {
+     "date": "",
+     "place": "Birds Paradise, Singapore",
+     "country": "Singapore"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/indian-golden-oriole-1.jpg",
+    "https://birds.roshnisubudhi.com/photos/indian-golden-oriole-2.jpg"
+   ]
+  },
+  {
+   "id": "indian-grey-hornbill",
+   "name": "Indian Grey Hornbill",
+   "scientific_name": "Ocyceros birostris",
+   "description": "A grey hornbill with a curved black bill and a small casque, flying in loose, undulating lines between fruiting trees.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2026-07-19",
+    "place": "Muthanallur Lake",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2026-11-21",
+     "place": "Ranganathittu Bird Sanctuary",
+     "country": "India"
+    },
+    {
+     "date": "2026-10-03",
+     "place": "Hoskote",
+     "country": "India"
+    },
+    {
+     "date": "2026-07-19",
+     "place": "Muthanallur Lake",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/indian-grey-hornbill-1.jpg",
+    "https://birds.roshnisubudhi.com/photos/indian-grey-hornbill-2.jpg"
+   ]
+  },
+  {
+   "id": "indian-koel",
+   "name": "Indian Koel",
+   "scientific_name": "Eudynamys scolopaceus",
+   "description": "The voice of Indian summer. The female is brown and spotted white, the male glossy black — both have ruby-red eyes.",
+   "notes": "A female, spotted from our balcony.",
+   "first_spotted": {
+    "date": "2026-10-02",
+    "place": "Home balcony",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2026-10-02",
+     "place": "Home balcony",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/indian-koel-1.jpg",
+    "https://birds.roshnisubudhi.com/photos/indian-koel-2.jpg"
+   ]
+  },
+  {
+   "id": "indian-paradise-flycatcher",
+   "name": "Indian Paradise Flycatcher",
+   "scientific_name": "Terpsiphone paradisi",
+   "description": "Males trail ribbon-like tail streamers up to three times their body length, in rufous or pure white, beneath a glossy black crested head.",
+   "notes": "Spotted a male at Cubbon Park. Spotted a rufous male at the parking of Ranganathittu Bird Sanctuary.",
+   "first_spotted": {
+    "date": "2026-01-26",
+    "place": "Cubbon Park, Bengaluru",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2026-11-24",
+     "place": "Ranganathittu Bird Sanctuary",
+     "country": "India"
+    },
+    {
+     "date": "2026-01-26",
+     "place": "Cubbon Park, Bengaluru",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/indian-paradise-flycatcher-1.jpg",
+    "https://birds.roshnisubudhi.com/photos/indian-paradise-flycatcher-2.jpg",
+    "https://birds.roshnisubudhi.com/photos/indian-paradise-flycatcher-3.jpg"
+   ]
+  },
+  {
+   "id": "indian-robin",
+   "name": "Indian Robin",
+   "scientific_name": "Saxicoloides fulicatus",
+   "description": "A small black robin with a white shoulder patch and chestnut under its tail, which it holds cocked high over its back.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2026-07-19",
+    "place": "Ambience, Raipur",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2026-10-26",
+     "place": "Anandam World City",
+     "country": "India"
+    },
+    {
+     "date": "2026-07-19",
+     "place": "Ambience, Raipur",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/indian-robin-1.jpg"
+   ]
+  },
+  {
+   "id": "indian-roller",
+   "name": "Indian Roller",
+   "scientific_name": "Coracias benghalensis",
+   "description": "Dull on a wire, dazzling in flight, when its wings explode in electric blues. It’s the state bird of Karnataka, Telangana and Odisha.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2025-12-28",
+    "place": "Anandam World City",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2025-12-28",
+     "place": "Anandam World City",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/indian-roller-1.jpg"
+   ]
+  },
+  {
+   "id": "indian-silverbill",
+   "name": "Indian Silverbill",
+   "scientific_name": "Euodice malabarica",
+   "description": "A soft sandy-brown finch with a stout silvery bill and a pointed black tail, living in small, sociable flocks.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2026-02-22",
+    "place": "Mullur Lake",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2026-02-22",
+     "place": "Mullur Lake",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/indian-silverbill-1.jpg",
+    "https://birds.roshnisubudhi.com/photos/indian-silverbill-2.jpg"
+   ]
+  },
+  {
+   "id": "indian-spot-billed-duck",
+   "name": "Indian Spot-billed Duck",
+   "scientific_name": "Anas poecilorhyncha",
+   "description": "A large scalloped-brown duck with a black bill tipped bright yellow, common on Indian lakes year-round.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2025-12-14",
+    "place": "Lalbagh Botanical Garden",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2025-12-14",
+     "place": "Lalbagh Botanical Garden",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/indian-spot-billed-duck-1.jpg",
+    "https://birds.roshnisubudhi.com/photos/indian-spot-billed-duck-2.jpg"
+   ]
+  },
+  {
+   "id": "indian-spotted-eagle",
+   "name": "Indian Spotted Eagle",
+   "scientific_name": "Clanga hastata",
+   "description": "A medium-sized brown eagle with a wide gape and pale-spotted wings, hunting frogs and rodents over wetlands and farmland; it is globally threatened.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2026-11-21",
+    "place": "Ranganathittu Bird Sanctuary",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2026-11-21",
+     "place": "Ranganathittu Bird Sanctuary",
+     "country": "India"
+    }
+   ],
+   "photos": []
+  },
+  {
+   "id": "indian-stone-curlew",
+   "name": "Indian Stone-curlew",
+   "scientific_name": "Burhinus indicus",
+   "description": "A cryptic, streaky-brown wader of dry ground with huge yellow eyes, it rests motionless by day and becomes active at dusk, calling with eerie wails.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2026-11-24",
+    "place": "Ranganathittu Bird Sanctuary",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2026-11-24",
+     "place": "Ranganathittu Bird Sanctuary",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/indian-stone-curlew-1.jpg"
+   ]
+  },
+  {
+   "id": "indian-white-eye",
+   "name": "Indian White-eye",
+   "scientific_name": "Zosterops palpebrosus",
+   "description": "A tiny yellow-green bird with a crisp white ring around its eye, moving through foliage in chattering flocks.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2025-06-16",
+    "place": "Chikmagalur",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2025-06-16",
+     "place": "Chikmagalur",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/indian-white-eye-1.jpg",
+    "https://birds.roshnisubudhi.com/photos/indian-white-eye-2.jpg"
+   ]
+  },
+  {
+   "id": "javan-myna",
+   "name": "Javan Myna",
+   "scientific_name": "Acridotheres javanicus",
+   "description": "A sooty-grey myna with a yellow bill and legs and flashing white wing patches; introduced from Java, it is now one of Singapore’s commonest birds.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2026-08-15",
+    "place": "Singapore",
+    "country": "Singapore"
+   },
+   "countries": [
+    "Singapore"
+   ],
+   "sightings": [
+    {
+     "date": "2026-08-15",
+     "place": "Singapore",
+     "country": "Singapore"
+    }
+   ],
+   "photos": []
+  },
+  {
+   "id": "jungle-babbler",
+   "name": "Jungle Babbler",
+   "scientific_name": "Argya striata",
+   "description": "A scruffy, earth-brown babbler with a pale eye that moves in noisy family groups of about seven, hence its nickname 'seven sisters'.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2026-11-21",
+    "place": "",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2026-11-21",
+     "place": "",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/jungle-babbler-1.jpg"
+   ]
+  },
+  {
+   "id": "kea",
+   "name": "Kea",
+   "scientific_name": "Nestor notabilis",
+   "description": "A clever, mischievous olive-green parrot of the Southern Alps, notorious for dismantling car wipers; scarlet-orange glows under its wings.",
+   "notes": "The world’s only alpine parrot. We spotted this in Franz Josef.",
+   "first_spotted": {
+    "date": "2026-03-10",
+    "place": "Franz Josef, New Zealand",
+    "country": "New Zealand"
+   },
+   "countries": [
+    "New Zealand"
+   ],
+   "sightings": [
+    {
+     "date": "2026-03-10",
+     "place": "Franz Josef, New Zealand",
+     "country": "New Zealand"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/kea-1.jpg",
+    "https://birds.roshnisubudhi.com/photos/kea-2.jpg"
+   ]
+  },
+  {
+   "id": "kelp-gull",
+   "name": "Kelp Gull",
+   "scientific_name": "Larus dominicanus",
+   "description": "A big black-backed gull with a yellow bill marked by a red spot, which its chicks peck to ask for food.",
+   "notes": "Also called the Southern Black-backed Gull.",
+   "first_spotted": {
+    "date": "2026-08-28",
+    "place": "Glenorchy, New Zealand",
+    "country": "New Zealand"
+   },
+   "countries": [
+    "New Zealand"
+   ],
+   "sightings": [
+    {
+     "date": "2026-08-28",
+     "place": "Glenorchy, New Zealand",
+     "country": "New Zealand"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/kelp-gull-1.jpg"
+   ]
+  },
+  {
+   "id": "kerer",
+   "name": "Kererū",
+   "scientific_name": "Hemiphaga novaeseelandiae",
+   "description": "New Zealand’s huge, iridescent green-and-white pigeon, whose whooshing wingbeats you hear before you see it; it spreads the seeds of native trees.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2026-10-03",
+    "place": "New Zealand",
+    "country": "New Zealand"
+   },
+   "countries": [
+    "New Zealand"
+   ],
+   "sightings": [
+    {
+     "date": "2026-10-03",
+     "place": "New Zealand",
+     "country": "New Zealand"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/kerer-1.jpg"
+   ]
+  },
+  {
+   "id": "kiwi",
+   "name": "Kiwi",
+   "scientific_name": "Apteryx",
+   "description": "New Zealand’s flightless national icon, with nostrils at the very tip of its long bill to sniff out worms at night.",
+   "notes": "In captivity, though.",
+   "first_spotted": {
+    "date": "2026-10-04",
+    "place": "New Zealand",
+    "country": "New Zealand"
+   },
+   "countries": [
+    "New Zealand"
+   ],
+   "sightings": [
+    {
+     "date": "2026-10-04",
+     "place": "New Zealand",
+     "country": "New Zealand"
+    }
+   ],
+   "photos": []
+  },
+  {
+   "id": "lesser-whistling-duck",
+   "name": "Lesser Whistling Duck",
+   "scientific_name": "Dendrocygna javanica",
+   "description": "A long-necked chestnut duck that flies in noisy flocks, named for the wheezy whistling calls it gives on the wing.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2026-11-28",
+    "place": "Saul Kere",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2026-11-28",
+     "place": "Saul Kere",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/lesser-whistling-duck-1.jpg"
+   ]
+  },
+  {
+   "id": "little-grebe",
+   "name": "Little Grebe",
+   "scientific_name": "Tachybaptus ruficollis",
+   "description": "A tiny, round diving bird with a chestnut neck that vanishes underwater in a blink and pops up somewhere else.",
+   "notes": "Not the first time I’d seen one.",
+   "first_spotted": {
+    "date": "2026-08-02",
+    "place": "",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2026-11-28",
+     "place": "",
+     "country": "India"
+    },
+    {
+     "date": "2026-08-02",
+     "place": "",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/little-grebe-1.jpg",
+    "https://birds.roshnisubudhi.com/photos/little-grebe-2.jpg"
+   ]
+  },
+  {
+   "id": "long-tailed-shrike",
+   "name": "Long-tailed Shrike",
+   "scientific_name": "Lanius schach",
+   "description": "A bold, long-tailed shrike with a black mask and rufous back, and a skilled mimic of other birds’ calls.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2026-10-04",
+    "place": "Anandam World City",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2026-10-04",
+     "place": "Anandam World City",
+     "country": "India"
+    }
+   ],
+   "photos": []
+  },
+  {
+   "id": "malabar-grey-hornbill",
+   "name": "Malabar Grey Hornbill",
+   "scientific_name": "Ocyceros griseus",
+   "description": "A Western Ghats endemic with a bright orange-red bill and no casque, its cackling laugh echoing through the forest.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2026-06-26",
+    "place": "JLR, Dandeli",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2026-06-26",
+     "place": "JLR, Dandeli",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/malabar-grey-hornbill-1.jpg"
+   ]
+  },
+  {
+   "id": "malabar-pied-hornbill",
+   "name": "Malabar Pied Hornbill",
+   "scientific_name": "Anthracoceros coronatus",
+   "description": "A spectacular black-and-white hornbill with a huge yellow casque, usually seen in pairs in Dandeli’s forests.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2026-06-26",
+    "place": "Dandeli",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2026-06-26",
+     "place": "Dandeli",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/malabar-pied-hornbill-1.jpg",
+    "https://birds.roshnisubudhi.com/photos/malabar-pied-hornbill-2.jpg",
+    "https://birds.roshnisubudhi.com/photos/malabar-pied-hornbill-3.jpg"
+   ]
+  },
+  {
+   "id": "mallard",
+   "name": "Mallard",
+   "scientific_name": "Anas platyrhynchos",
+   "description": "The ancestor of most farmyard ducks; females are mottled brown with a flash of blue on the wing.",
+   "notes": "A female.",
+   "first_spotted": {
+    "date": "2026-10-03",
+    "place": "New Zealand",
+    "country": "New Zealand"
+   },
+   "countries": [
+    "New Zealand"
+   ],
+   "sightings": [
+    {
+     "date": "2026-10-03",
+     "place": "New Zealand",
+     "country": "New Zealand"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/mallard-1.jpg"
+   ]
+  },
+  {
+   "id": "muscovy-duck",
+   "name": "Muscovy Duck",
+   "scientific_name": "Cairina moschata",
+   "description": "A large, heavy duck with red warty skin around the face, originally from Central and South America.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2026-10-03",
+    "place": "New Zealand",
+    "country": "New Zealand"
+   },
+   "countries": [
+    "New Zealand"
+   ],
+   "sightings": [
+    {
+     "date": "2026-10-03",
+     "place": "New Zealand",
+     "country": "New Zealand"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/muscovy-duck-1.jpg"
+   ]
+  },
+  {
+   "id": "new-zealand-bellbird",
+   "name": "New Zealand Bellbird",
+   "scientific_name": "Anthornis melanura",
+   "description": "An olive-green honeyeater found only in New Zealand, whose clear song Captain Cook likened to small bells.",
+   "notes": "Saw it a couple of times but couldn’t take a photo.",
+   "first_spotted": {
+    "date": "2026-10-04",
+    "place": "New Zealand",
+    "country": "New Zealand"
+   },
+   "countries": [
+    "New Zealand"
+   ],
+   "sightings": [
+    {
+     "date": "2026-10-04",
+     "place": "New Zealand",
+     "country": "New Zealand"
+    }
+   ],
+   "photos": []
+  },
+  {
+   "id": "new-zealand-fantail",
+   "name": "New Zealand Fantail",
+   "scientific_name": "Rhipidura fuliginosa",
+   "description": "A tiny, restless flycatcher that fans its tail and follows walkers to snap up the insects they disturb.",
+   "notes": "Spotted at one of our stops on the way to Franz Josef.",
+   "first_spotted": {
+    "date": "2026-03-09",
+    "place": "On the way to Franz Josef, New Zealand",
+    "country": "New Zealand"
+   },
+   "countries": [
+    "New Zealand"
+   ],
+   "sightings": [
+    {
+     "date": "2026-03-09",
+     "place": "On the way to Franz Josef, New Zealand",
+     "country": "New Zealand"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/new-zealand-fantail-1.jpg"
+   ]
+  },
+  {
+   "id": "new-zealand-scaup",
+   "name": "New Zealand Scaup",
+   "scientific_name": "Aythya novaeseelandiae",
+   "description": "A small, dark diving duck found only in New Zealand; the male has striking golden-yellow eyes.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2026-10-03",
+    "place": "Botanic Gardens, Christchurch",
+    "country": "New Zealand"
+   },
+   "countries": [
+    "New Zealand"
+   ],
+   "sightings": [
+    {
+     "date": "2026-10-03",
+     "place": "Botanic Gardens, Christchurch",
+     "country": "New Zealand"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/new-zealand-scaup-1.jpg"
+   ]
+  },
+  {
+   "id": "oriental-magpie-robin",
+   "name": "Oriental Magpie-robin",
+   "scientific_name": "Copsychus saularis",
+   "description": "A black-and-white songster that holds its tail cocked high as it sings from rooftops — Bangladesh’s national bird.",
+   "notes": "A small passerine, once grouped with the thrushes and now considered an Old World flycatcher. Common across the Indian subcontinent in gardens and forests, and well known for its song.",
+   "first_spotted": {
+    "date": "2025-06-14",
+    "place": "Bolgatty Palace, Kochi",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2025-06-14",
+     "place": "Bolgatty Palace, Kochi",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/oriental-magpie-robin-1.jpg"
+   ]
+  },
+  {
+   "id": "pacific-swallow",
+   "name": "Pacific Swallow",
+   "scientific_name": "Hirundo tahitica",
+   "description": "A small glossy-blue swallow with a rusty throat, hawking insects over coasts and towns across Southeast Asia.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2026-08-13",
+    "place": "Singapore",
+    "country": "Singapore"
+   },
+   "countries": [
+    "Singapore"
+   ],
+   "sightings": [
+    {
+     "date": "2026-08-13",
+     "place": "Singapore",
+     "country": "Singapore"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/pacific-swallow-1.jpg"
+   ]
+  },
+  {
+   "id": "paddyfield-pipit",
+   "name": "Paddyfield Pipit",
+   "scientific_name": "Anthus rufulus",
+   "description": "A streaky brown bird of grassland that runs along the ground and bobs its tail — easily mistaken for a lark.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2026-10-03",
+    "place": "Hoskote",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2026-10-03",
+     "place": "Hoskote",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/paddyfield-pipit-1.jpg",
+    "https://birds.roshnisubudhi.com/photos/paddyfield-pipit-2.jpg"
+   ]
+  },
+  {
+   "id": "painted-stork",
+   "name": "Painted Stork",
+   "scientific_name": "Mycteria leucocephala",
+   "description": "A large stork with a waxy yellow bill, bare orange face and pink feathers above its tail, as if brushed with watercolour.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2025-10-12",
+    "place": "",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2026-08-25",
+     "place": "DBH Lake",
+     "country": "India"
+    },
+    {
+     "date": "2025-10-12",
+     "place": "",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/painted-stork-1.jpg",
+    "https://birds.roshnisubudhi.com/photos/painted-stork-2.jpg"
+   ]
+  },
+  {
+   "id": "pale-billed-flowerpecker",
+   "name": "Pale-billed Flowerpecker",
+   "scientific_name": "Dicaeum erythrorhynchos",
+   "description": "One of India’s smallest birds, a plain olive-grey dot with a pale pink bill that feeds on mistletoe berries.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2026-08-03",
+    "place": "Home balcony",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2026-08-03",
+     "place": "Home balcony",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/pale-billed-flowerpecker-1.jpg"
+   ]
+  },
+  {
+   "id": "paradise-shelduck",
+   "name": "Paradise Shelduck",
+   "scientific_name": "Tadorna variegata",
+   "description": "A New Zealand endemic where, unusually, the female is the showier one: chestnut with a white head, while the male is dark grey.",
+   "notes": "Photographed both male and female.",
+   "first_spotted": {
+    "date": "2026-10-03",
+    "place": "New Zealand",
+    "country": "New Zealand"
+   },
+   "countries": [
+    "New Zealand"
+   ],
+   "sightings": [
+    {
+     "date": "2026-10-03",
+     "place": "New Zealand",
+     "country": "New Zealand"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/paradise-shelduck-1.jpg"
+   ]
+  },
+  {
+   "id": "pelican",
+   "name": "Pelican",
+   "scientific_name": "Pelecanus",
+   "description": "A huge waterbird with an expandable throat pouch; on Bengaluru’s lakes, spot-billed pelicans fish together in slow, coordinated groups.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2025-10-07",
+    "place": "Saul Kere",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2025-10-07",
+     "place": "Saul Kere",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/pelican-1.jpg",
+    "https://birds.roshnisubudhi.com/photos/pelican-2.jpg",
+    "https://birds.roshnisubudhi.com/photos/pelican-3.jpg"
+   ]
+  },
+  {
+   "id": "pied-bushchat",
+   "name": "Pied Bushchat",
+   "scientific_name": "Saxicola caprata",
+   "description": "A small black chat with a white wing patch, perching upright on bush tops and fence posts across open country.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2026-07-19",
+    "place": "",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2026-07-19",
+     "place": "",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/pied-bushchat-1.jpg"
+   ]
+  },
+  {
+   "id": "pied-kingfisher",
+   "name": "Pied Kingfisher",
+   "scientific_name": "Ceryle rudis",
+   "description": "A black-and-white kingfisher that hovers like a kestrel over water before diving straight down for fish.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2026-01-25",
+    "place": "Saul Kere",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2026-01-25",
+     "place": "Saul Kere",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/pied-kingfisher-1.jpg"
+   ]
+  },
+  {
+   "id": "pied-shag",
+   "name": "Pied Shag",
+   "scientific_name": "Phalacrocorax varius",
+   "description": "A sleek black-and-white cormorant that nests in coastal trees and fishes in sheltered harbours.",
+   "notes": "Locals call them ‘tree penguins’ because they look so much like penguins!",
+   "first_spotted": {
+    "date": "2026-10-03",
+    "place": "New Zealand",
+    "country": "New Zealand"
+   },
+   "countries": [
+    "New Zealand"
+   ],
+   "sightings": [
+    {
+     "date": "2026-10-03",
+     "place": "New Zealand",
+     "country": "New Zealand"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/pied-shag-1.jpg"
+   ]
+  },
+  {
+   "id": "pied-wagtail",
+   "name": "Pied Wagtail",
+   "scientific_name": "Motacilla maderaspatensis",
+   "description": "A boldly pied wagtail with a white eyebrow, fond of rooftops, swimming pools and riverside rocks.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2026-02-15",
+    "place": "Olde Resort, Bengaluru",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2026-07-22",
+     "place": "Near the pool at APR",
+     "country": "India"
+    },
+    {
+     "date": "2026-02-15",
+     "place": "Olde Resort, Bengaluru",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/pied-wagtail-1.jpg",
+    "https://birds.roshnisubudhi.com/photos/pied-wagtail-2.jpg",
+    "https://birds.roshnisubudhi.com/photos/pied-wagtail-3.jpg"
+   ]
+  },
+  {
+   "id": "plain-prinia",
+   "name": "Plain Prinia",
+   "scientific_name": "Prinia inornata",
+   "description": "A plain, buff-brown warbler with a long, often-cocked tail, buzzing like an insect from tall grass.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2026-10-26",
+    "place": "Ambience, Raipur",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2026-10-26",
+     "place": "Ambience, Raipur",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/plain-prinia-1.jpg",
+    "https://birds.roshnisubudhi.com/photos/plain-prinia-2.jpg",
+    "https://birds.roshnisubudhi.com/photos/plain-prinia-3.jpg",
+    "https://birds.roshnisubudhi.com/photos/plain-prinia-4.jpg"
+   ]
+  },
+  {
+   "id": "plum-headed-parakeet",
+   "name": "Plum-headed Parakeet",
+   "scientific_name": "Psittacula cyanocephala",
+   "description": "A slender green parakeet; the male wears a head of plum-rose fading to blue, above a long white-tipped tail.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2025-12-28",
+    "place": "Kanha National Park",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2025-12-28",
+     "place": "Kanha National Park",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/plum-headed-parakeet-1.jpg"
+   ]
+  },
+  {
+   "id": "purple-heron",
+   "name": "Purple Heron",
+   "scientific_name": "Ardea purpurea",
+   "description": "A slender, snake-necked heron in chestnut and slate that skulks in reedbeds more than its grey cousin.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2025-12-14",
+    "place": "Saul Kere",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2026-02-22",
+     "place": "",
+     "country": "India"
+    },
+    {
+     "date": "2025-12-14",
+     "place": "Saul Kere",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/purple-heron-1.jpg",
+    "https://birds.roshnisubudhi.com/photos/purple-heron-2.jpg",
+    "https://birds.roshnisubudhi.com/photos/purple-heron-3.jpg"
+   ]
+  },
+  {
+   "id": "purple-sunbird",
+   "name": "Purple Sunbird",
+   "scientific_name": "Cinnyris asiaticus",
+   "description": "In breeding season the male turns entirely glossy purple-black; it sips nectar with a curved bill and often hangs upside down.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2026-11-02",
+    "place": "Ambience, Raipur",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2026-11-02",
+     "place": "Ambience, Raipur",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/purple-sunbird-1.jpg",
+    "https://birds.roshnisubudhi.com/photos/purple-sunbird-2.jpg"
+   ]
+  },
+  {
+   "id": "purple-rumped-sunbird",
+   "name": "Purple-rumped Sunbird",
+   "scientific_name": "Leptocoma zeylonica",
+   "description": "A tiny sunbird; the male is a patchwork of maroon, emerald and lemon-yellow, often hovering briefly at flowers.",
+   "notes": "Photographed both male and female.",
+   "first_spotted": {
+    "date": "2026-07-27",
+    "place": "Bengaluru",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2026-08-25",
+     "place": "",
+     "country": "India"
+    },
+    {
+     "date": "2026-07-27",
+     "place": "Bengaluru",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/purple-rumped-sunbird-1.jpg",
+    "https://birds.roshnisubudhi.com/photos/purple-rumped-sunbird-2.jpg",
+    "https://birds.roshnisubudhi.com/photos/purple-rumped-sunbird-3.jpg"
+   ]
+  },
+  {
+   "id": "red-avadavat",
+   "name": "Red Avadavat",
+   "scientific_name": "Amandava amandava",
+   "description": "A tiny finch; breeding males turn crimson sprinkled with white stars, like embers.",
+   "notes": "First saw a male and female together at Muthanallur Lake. Later spotted males around Ambience, Kachna, Raipur, and photographed a pair perched on an open branch there.",
+   "first_spotted": {
+    "date": "2026-07-19",
+    "place": "Muthanallur Lake",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2026-10-31",
+     "place": "Ambience, Raipur",
+     "country": "India"
+    },
+    {
+     "date": "2026-10-28",
+     "place": "Ambience, Kachna, Raipur",
+     "country": "India"
+    },
+    {
+     "date": "2026-10-26",
+     "place": "Ambience, Kachna, Raipur",
+     "country": "India"
+    },
+    {
+     "date": "2026-07-19",
+     "place": "Muthanallur Lake",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/red-avadavat-1.jpg"
+   ]
+  },
+  {
+   "id": "red-billed-gull",
+   "name": "Red-billed Gull",
+   "scientific_name": "Chroicocephalus novaehollandiae",
+   "description": "A small, neat gull with a bright red bill and legs — the familiar beach gull of New Zealand, where it’s called the red-billed gull.",
+   "notes": "Also called the Silver Gull.",
+   "first_spotted": {
+    "date": "2026-08-28",
+    "place": "New Zealand",
+    "country": "New Zealand"
+   },
+   "countries": [
+    "New Zealand"
+   ],
+   "sightings": [
+    {
+     "date": "2026-08-28",
+     "place": "New Zealand",
+     "country": "New Zealand"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/red-billed-gull-1.jpg"
+   ]
+  },
+  {
+   "id": "red-naped-ibis",
+   "name": "Red-naped Ibis",
+   "scientific_name": "Pseudibis papillosa",
+   "description": "A dark ibis of dry fields and lake edges, with a bald black head crowned by a patch of red warts and a white shoulder flash.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2026-11-21",
+    "place": "Ranganathittu Bird Sanctuary",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2026-11-21",
+     "place": "Ranganathittu Bird Sanctuary",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/red-naped-ibis-1.jpg",
+    "https://birds.roshnisubudhi.com/photos/red-naped-ibis-2.jpg"
+   ]
+  },
+  {
+   "id": "red-vented-bulbul",
+   "name": "Red-vented Bulbul",
+   "scientific_name": "Pycnonotus cafer",
+   "description": "A dark, scaly-backed bulbul with a short black crest and a crimson patch under the tail; one of India's most familiar garden birds.",
+   "notes": "Spotted sometime in late 2025.",
+   "first_spotted": {
+    "date": "2025",
+    "place": "",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2025",
+     "place": "",
+     "country": "India"
+    }
+   ],
+   "photos": []
+  },
+  {
+   "id": "red-wattled-lapwing",
+   "name": "Red-wattled Lapwing",
+   "scientific_name": "Vanellus indicus",
+   "description": "A long-legged plover with a red wattle in front of each eye; its shrill ‘did-he-do-it’ alarm call is one of India’s most familiar sounds.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2025-12-28",
+    "place": "",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2025-12-28",
+     "place": "",
+     "country": "India"
+    }
+   ],
+   "photos": []
+  },
+  {
+   "id": "red-whiskered-bulbul",
+   "name": "Red-whiskered Bulbul",
+   "scientific_name": "Pycnonotus jocosus",
+   "description": "A cheerful bulbul with a tall black crest, a red ‘whisker’ behind the eye and a red patch under the tail.",
+   "notes": "Finally managed to take a photo early in the morning in Chikmagalur, after many attempts in Bengaluru.",
+   "first_spotted": {
+    "date": "2025-10-04",
+    "place": "Chikmagalur",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2025-10-04",
+     "place": "Chikmagalur",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/red-whiskered-bulbul-1.jpg"
+   ]
+  },
+  {
+   "id": "river-tern",
+   "name": "River Tern",
+   "scientific_name": "Sterna aurantia",
+   "description": "A slender grey-and-white tern with a black cap and a bright yellow dagger of a bill, diving headfirst into rivers for fish.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2026-11-21",
+    "place": "Ranganathittu Bird Sanctuary",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2026-11-21",
+     "place": "Ranganathittu Bird Sanctuary",
+     "country": "India"
+    }
+   ],
+   "photos": []
+  },
+  {
+   "id": "rose-ringed-parakeet",
+   "name": "Rose-ringed Parakeet",
+   "scientific_name": "Psittacula krameri",
+   "description": "A bright green, long-tailed parakeet with a red hooked bill; males wear a thin black-and-rose ring around the neck.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2026-11-21",
+    "place": "",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2026-11-21",
+     "place": "",
+     "country": "India"
+    }
+   ],
+   "photos": []
+  },
+  {
+   "id": "rosy-starling",
+   "name": "Rosy Starling",
+   "scientific_name": "Pastor roseus",
+   "description": "A winter visitor from Central Asia in pink and glossy black, arriving in huge, swirling flocks.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2026-02-22",
+    "place": "Mullur Lake",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2026-02-22",
+     "place": "Mullur Lake",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/rosy-starling-1.jpg"
+   ]
+  },
+  {
+   "id": "scaly-breasted-munia",
+   "name": "Scaly-breasted Munia",
+   "scientific_name": "Lonchura punctulata",
+   "description": "A small chocolate-brown finch whose white belly is patterned with dark scallops, like fish scales.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2026-06-30",
+    "place": "Home balcony",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2026-06-30",
+     "place": "Home balcony",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/scaly-breasted-munia-1.jpg",
+    "https://birds.roshnisubudhi.com/photos/scaly-breasted-munia-2.jpg",
+    "https://birds.roshnisubudhi.com/photos/scaly-breasted-munia-3.jpg"
+   ]
+  },
+  {
+   "id": "scarlet-minivet",
+   "name": "Scarlet Minivet",
+   "scientific_name": "Pericrocotus speciosus",
+   "description": "Flames in the canopy: males are scarlet and black, females yellow and grey, moving through treetops in bright flocks.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2026-06-27",
+    "place": "Dandeli",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2026-06-27",
+     "place": "Dandeli",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/scarlet-minivet-1.jpg",
+    "https://birds.roshnisubudhi.com/photos/scarlet-minivet-2.jpg"
+   ]
+  },
+  {
+   "id": "shikra",
+   "name": "Shikra",
+   "scientific_name": "Accipiter badius",
+   "description": "A small, fierce hawk with a grey back and finely barred chest that darts through trees to ambush lizards and birds.",
+   "notes": "Saw one with a kill!",
+   "first_spotted": {
+    "date": "2026-06-30",
+    "place": "Dandeli",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2026-06-30",
+     "place": "Dandeli",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/shikra-1.jpg",
+    "https://birds.roshnisubudhi.com/photos/shikra-2.jpg"
+   ]
+  },
+  {
+   "id": "silvereye",
+   "name": "Silvereye",
+   "scientific_name": "Zosterops lateralis",
+   "description": "A tiny olive bird with a bright white eye ring that flew across to New Zealand from Australia on its own in the 1800s.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2026-03-14",
+    "place": "Christchurch Botanic Gardens, New Zealand",
+    "country": "New Zealand"
+   },
+   "countries": [
+    "New Zealand"
+   ],
+   "sightings": [
+    {
+     "date": "2026-03-14",
+     "place": "Christchurch Botanic Gardens, New Zealand",
+     "country": "New Zealand"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/silvereye-1.jpg"
+   ]
+  },
+  {
+   "id": "south-island-robin",
+   "name": "South Island Robin",
+   "scientific_name": "Petroica australis",
+   "description": "A tame, inquisitive forest robin that often hops right up to walkers’ boots; found only in New Zealand.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2026-08-28",
+    "place": "New Zealand",
+    "country": "New Zealand"
+   },
+   "countries": [
+    "New Zealand"
+   ],
+   "sightings": [
+    {
+     "date": "2026-08-28",
+     "place": "New Zealand",
+     "country": "New Zealand"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/south-island-robin-1.jpg"
+   ]
+  },
+  {
+   "id": "spotted-owlet",
+   "name": "Spotted Owlet",
+   "scientific_name": "Athene brama",
+   "description": "A small, wide-eyed owl that roosts in tree hollows and old buildings, bobbing its head comically as it stares at you.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2025-12-13",
+    "place": "Lalbagh Botanical Garden",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2025-12-13",
+     "place": "Lalbagh Botanical Garden",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/spotted-owlet-1.jpg",
+    "https://birds.roshnisubudhi.com/photos/spotted-owlet-2.jpg"
+   ]
+  },
+  {
+   "id": "swamp-harrier",
+   "name": "Swamp Harrier",
+   "scientific_name": "Circus approximans",
+   "description": "A large brown hawk that quarters low over swamps and roadsides in New Zealand, often seen feeding on roadkill.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2026-10-03",
+    "place": "New Zealand",
+    "country": "New Zealand"
+   },
+   "countries": [
+    "New Zealand"
+   ],
+   "sightings": [
+    {
+     "date": "2026-10-03",
+     "place": "New Zealand",
+     "country": "New Zealand"
+    }
+   ],
+   "photos": []
+  },
+  {
+   "id": "tickell-s-blue-flycatcher",
+   "name": "Tickell’s Blue Flycatcher",
+   "scientific_name": "Cyornis tickelliae",
+   "description": "A small flycatcher of the forest shade, deep blue above with an orange breast, singing a sweet tinkling song.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2026-06-30",
+    "place": "Dandeli",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2026-06-30",
+     "place": "Dandeli",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/tickell-s-blue-flycatcher-1.jpg"
+   ]
+  },
+  {
+   "id": "tomtit",
+   "name": "Tomtit",
+   "scientific_name": "Petroica macrocephala",
+   "description": "A tiny, big-headed New Zealand robin; the male is black above and white below, with a small white spot above the bill.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2026-10-03",
+    "place": "New Zealand",
+    "country": "New Zealand"
+   },
+   "countries": [
+    "New Zealand"
+   ],
+   "sightings": [
+    {
+     "date": "2026-10-03",
+     "place": "New Zealand",
+     "country": "New Zealand"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/tomtit-1.jpg",
+    "https://birds.roshnisubudhi.com/photos/tomtit-2.jpg"
+   ]
+  },
+  {
+   "id": "tricoloured-munia",
+   "name": "Tricoloured Munia",
+   "scientific_name": "Lonchura malacca",
+   "description": "A small finch in three neat colours — black head, chestnut back and white belly — usually in grassy wetlands.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2026-07-21",
+    "place": "",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2026-07-21",
+     "place": "",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/tricoloured-munia-1.jpg",
+    "https://birds.roshnisubudhi.com/photos/tricoloured-munia-2.jpg"
+   ]
+  },
+  {
+   "id": "t",
+   "name": "Tūī",
+   "scientific_name": "Prosthemadera novaeseelandiae",
+   "description": "A glossy, iridescent honeyeater with a white ‘parson’s collar’ of throat tufts; it can sing two notes at once.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2026-03-08",
+    "place": "Wānaka, New Zealand",
+    "country": "New Zealand"
+   },
+   "countries": [
+    "New Zealand"
+   ],
+   "sightings": [
+    {
+     "date": "2026-03-08",
+     "place": "Wānaka, New Zealand",
+     "country": "New Zealand"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/t-1.jpg",
+    "https://birds.roshnisubudhi.com/photos/t-2.jpg"
+   ]
+  },
+  {
+   "id": "vernal-hanging-parrot",
+   "name": "Vernal Hanging Parrot",
+   "scientific_name": "Loriculus vernalis",
+   "description": "A tiny green parrot that, uniquely, sleeps hanging upside down like a bat.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2026-06-28",
+    "place": "Dandeli",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2026-06-28",
+     "place": "Dandeli",
+     "country": "India"
+    }
+   ],
+   "photos": []
+  },
+  {
+   "id": "western-yellow-wagtail",
+   "name": "Western Yellow Wagtail",
+   "scientific_name": "Motacilla flava",
+   "description": "A slender winter visitor with bright yellow underparts and an olive back, wagging its tail as it walks through wet grass near grazing cattle.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2026-11-28",
+    "place": "Saul Kere",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2026-11-28",
+     "place": "Saul Kere",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/western-yellow-wagtail-1.jpg",
+    "https://birds.roshnisubudhi.com/photos/western-yellow-wagtail-2.jpg"
+   ]
+  },
+  {
+   "id": "white-browed-bulbul",
+   "name": "White-browed Bulbul",
+   "scientific_name": "Pycnonotus luteolus",
+   "description": "An understated olive bulbul with a white eyebrow, whose loud, bubbling song bursts out of scrub and hedgerows.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2026-02-20",
+    "place": "Saul Kere",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2026-02-20",
+     "place": "Saul Kere",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/white-browed-bulbul-1.jpg"
+   ]
+  },
+  {
+   "id": "white-cheeked-barbet",
+   "name": "White-cheeked Barbet",
+   "scientific_name": "Psilopogon viridis",
+   "description": "A green barbet of south India’s gardens with a white cheek stripe, calling a monotonous ‘kutroo-kutroo’ all day.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2026-01-18",
+    "place": "Saul Kere",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2026-01-18",
+     "place": "Saul Kere",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/white-cheeked-barbet-1.jpg"
+   ]
+  },
+  {
+   "id": "white-faced-heron",
+   "name": "White-faced Heron",
+   "scientific_name": "Egretta novaehollandiae",
+   "description": "A slender blue-grey heron with a white face, now New Zealand’s most common heron, often found in paddocks and on shores.",
+   "notes": "Spotted next to the very famous Wānaka Tree.",
+   "first_spotted": {
+    "date": "2026-03-09",
+    "place": "Wānaka, New Zealand",
+    "country": "New Zealand"
+   },
+   "countries": [
+    "New Zealand"
+   ],
+   "sightings": [
+    {
+     "date": "2026-03-09",
+     "place": "Wānaka, New Zealand",
+     "country": "New Zealand"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/white-faced-heron-1.jpg"
+   ]
+  },
+  {
+   "id": "white-rumped-shama",
+   "name": "White-rumped Shama",
+   "scientific_name": "Copsychus malabaricus",
+   "description": "A glossy black forest robin with a rich chestnut belly, a white rump and a very long tail; one of Asia's finest songsters.",
+   "notes": "Seen on our (Tejas and my) first safari together at Dubbare Elephant Camp.",
+   "first_spotted": {
+    "date": "2025-05-03",
+    "place": "Dubbare Elephant Camp, Coorg",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2025-05-03",
+     "place": "Dubbare Elephant Camp, Coorg",
+     "country": "India"
+    }
+   ],
+   "photos": []
+  },
+  {
+   "id": "white-spotted-fantail",
+   "name": "White-spotted Fantail",
+   "scientific_name": "Rhipidura albogularis",
+   "description": "A restless little flycatcher of Indian woodland that fans and flicks its tail as it dances after insects; its dark breast is dotted with white spots.",
+   "notes": "Different from the fantail I saw in New Zealand.",
+   "first_spotted": {
+    "date": "2026-11-21",
+    "place": "Ranganathittu Bird Sanctuary",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2026-11-21",
+     "place": "Ranganathittu Bird Sanctuary",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/white-spotted-fantail-1.jpg"
+   ]
+  },
+  {
+   "id": "white-throated-kingfisher",
+   "name": "White-throated Kingfisher",
+   "scientific_name": "Halcyon smyrnensis",
+   "description": "A loud chocolate-and-turquoise kingfisher with a huge red bill and white bib, hunting as often on land as in water.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2025-11-23",
+    "place": "Vembanad Lake, Kumarakom",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2025-11-23",
+     "place": "Vembanad Lake, Kumarakom",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/white-throated-kingfisher-1.jpg"
+   ]
+  },
+  {
+   "id": "wire-tailed-swallow",
+   "name": "Wire-tailed Swallow",
+   "scientific_name": "Hirundo smithii",
+   "description": "A gleaming blue-and-white swallow with a chestnut cap and two impossibly fine wires for a tail.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2026-06-27",
+    "place": "Dandeli",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2026-06-27",
+     "place": "Dandeli",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/wire-tailed-swallow-1.jpg",
+    "https://birds.roshnisubudhi.com/photos/wire-tailed-swallow-2.jpg"
+   ]
+  },
+  {
+   "id": "wood-sandpiper",
+   "name": "Wood Sandpiper",
+   "scientific_name": "Tringa glareola",
+   "description": "A delicate, spangled wader that migrates from Arctic Europe and Asia to spend the winter on India’s wetlands.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2026-02-03",
+    "place": "Saul Kere",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2026-02-03",
+     "place": "Saul Kere",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/wood-sandpiper-1.jpg",
+    "https://birds.roshnisubudhi.com/photos/wood-sandpiper-2.jpg"
+   ]
+  },
+  {
+   "id": "woolly-necked-stork",
+   "name": "Woolly-necked Stork",
+   "scientific_name": "Ciconia episcopus",
+   "description": "A dark stork with a fluffy white neck that looks like a woolly scarf, usually walking slowly through fields and grassland.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2026-06-26",
+    "place": "Dandeli",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2026-11-22",
+     "place": "Mysore",
+     "country": "India"
+    },
+    {
+     "date": "2026-10",
+     "place": "Raipur",
+     "country": "India"
+    },
+    {
+     "date": "2026-06-27",
+     "place": "Dandeli",
+     "country": "India"
+    },
+    {
+     "date": "2026-06-26",
+     "place": "Dandeli",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/woolly-necked-stork-1.jpg",
+    "https://birds.roshnisubudhi.com/photos/woolly-necked-stork-2.jpg"
+   ]
+  },
+  {
+   "id": "yellow-vented-bulbul",
+   "name": "Yellow-vented Bulbul",
+   "scientific_name": "Pycnonotus goiavier",
+   "description": "Singapore’s most familiar garden bird, a brown-and-white bulbul with a sunny yellow vent.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2026-08-15",
+    "place": "Singapore",
+    "country": "Singapore"
+   },
+   "countries": [
+    "Singapore"
+   ],
+   "sightings": [
+    {
+     "date": "2026-08-15",
+     "place": "Singapore",
+     "country": "Singapore"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/yellow-vented-bulbul-1.jpg"
+   ]
+  },
+  {
+   "id": "zitting-cisticola",
+   "name": "Zitting Cisticola",
+   "scientific_name": "Cisticola juncidis",
+   "description": "A tiny streaky warbler that zigzags over grassland calling ‘zit… zit… zit’ with each dip of its flight.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2026-07-19",
+    "place": "",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2026-07-19",
+     "place": "",
+     "country": "India"
+    }
+   ],
+   "photos": []
+  }
+ ]
+}
