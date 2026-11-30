@@ -19,11 +19,13 @@
  "fields": {
   "first_spotted": "Earliest dated sighting (the day the species became a 'lifer').",
   "sightings[].date": "YYYY-MM-DD, or YYYY-MM / YYYY when only the month or year is known, or empty.",
+  "url": "Direct link to the bird on the website; opens its detail view.",
   "photos": "Roshni's own photographs. Please credit 'Roshni Subudhi' and link to the site if reused."
  },
  "birds": [
   {
    "id": "albatross",
+   "url": "https://birds.roshnisubudhi.com/#albatross",
    "name": "Albatross",
    "scientific_name": "Diomedeidae",
    "description": "Ocean wanderers with the longest wingspans of any bird, able to glide for hours over the Southern Ocean with barely a wingbeat.",
@@ -49,6 +51,7 @@
   },
   {
    "id": "ashy-prinia",
+   "url": "https://birds.roshnisubudhi.com/#ashy-prinia",
    "name": "Ashy Prinia",
    "scientific_name": "Prinia socialis",
    "description": "A tiny, loud warbler with an ash-grey back and a long cocked tail; its sharp ‘zeet-zeet’ rings from garden hedges.",
@@ -74,6 +77,7 @@
   },
   {
    "id": "asian-green-bee-eater",
+   "url": "https://birds.roshnisubudhi.com/#asian-green-bee-eater",
    "name": "Asian Green Bee-eater",
    "scientific_name": "Merops orientalis",
    "description": "A slender emerald jewel that sallies out from wires to snap up bees mid-air, then beats them against its perch before swallowing.",
@@ -106,6 +110,7 @@
   },
   {
    "id": "asian-openbill",
+   "url": "https://birds.roshnisubudhi.com/#asian-openbill",
    "name": "Asian Openbill",
    "scientific_name": "Anastomus oscitans",
    "description": "A small stork named for the gap between its mandibles — the perfect tool for prising open apple snails.",
@@ -132,6 +137,7 @@
   },
   {
    "id": "australian-magpie",
+   "url": "https://birds.roshnisubudhi.com/#australian-magpie",
    "name": "Australian Magpie",
    "scientific_name": "Gymnorhina tibicen",
    "description": "A bold black-and-white songbird introduced to New Zealand, famous for its rich, flute-like carolling at dawn.",
@@ -155,6 +161,7 @@
   },
   {
    "id": "bay-backed-shrike",
+   "url": "https://birds.roshnisubudhi.com/#bay-backed-shrike",
    "name": "Bay-backed Shrike",
    "scientific_name": "Lanius vittatus",
    "description": "A small shrike with a maroon back and a black bandit mask; it impales prey on thorns like a tiny butcher’s larder.",
@@ -181,6 +188,7 @@
   },
   {
    "id": "baya-weaver",
+   "url": "https://birds.roshnisubudhi.com/#baya-weaver",
    "name": "Baya Weaver",
    "scientific_name": "Ploceus philippinus",
    "description": "The architect of Indian fields: males weave hanging, bottle-shaped nests from strips of grass and palm leaf.",
@@ -207,6 +215,7 @@
   },
   {
    "id": "black-drongo",
+   "url": "https://birds.roshnisubudhi.com/#black-drongo",
    "name": "Black Drongo",
    "scientific_name": "Dicrurus macrocercus",
    "description": "A glossy black, fork-tailed bird that sits on wires and fence posts, boldly chasing off crows and even raptors.",
@@ -232,6 +241,7 @@
   },
   {
    "id": "black-kite",
+   "url": "https://birds.roshnisubudhi.com/#black-kite",
    "name": "Black Kite",
    "scientific_name": "Milvus migrans",
    "description": "India’s most familiar city raptor, recognisable by its shallow forked tail as it circles lazily over rooftops.",
@@ -258,6 +268,7 @@
   },
   {
    "id": "black-swan",
+   "url": "https://birds.roshnisubudhi.com/#black-swan",
    "name": "Black Swan",
    "scientific_name": "Cygnus atratus",
    "description": "An all-black swan from Australia with a scarlet bill, now at home on New Zealand’s lakes; its white flight feathers show only in flight.",
@@ -283,6 +294,7 @@
   },
   {
    "id": "black-billed-gull",
+   "url": "https://birds.roshnisubudhi.com/#black-billed-gull",
    "name": "Black-billed Gull",
    "scientific_name": "Chroicocephalus bulleri",
    "description": "One of the world’s most threatened gulls, found only in New Zealand and nesting on braided South Island riverbeds.",
@@ -308,6 +320,7 @@
   },
   {
    "id": "black-crowned-night-heron",
+   "url": "https://birds.roshnisubudhi.com/#black-crowned-night-heron",
    "name": "Black-crowned Night Heron",
    "scientific_name": "Nycticorax nycticorax",
    "description": "A stocky, short-necked heron with a black cap and ruby eyes, mostly active at dusk and croaking ‘quark’ as it flies.",
@@ -342,6 +355,7 @@
   },
   {
    "id": "black-headed-ibis",
+   "url": "https://birds.roshnisubudhi.com/#black-headed-ibis",
    "name": "Black-headed Ibis",
    "scientific_name": "Threskiornis melanocephalus",
    "description": "A white ibis with a bare black head and neck and a long down-curved bill, often probing paddy fields and lake edges in small flocks.",
@@ -367,6 +381,7 @@
   },
   {
    "id": "black-hooded-oriole",
+   "url": "https://birds.roshnisubudhi.com/#black-hooded-oriole",
    "name": "Black-hooded Oriole",
    "scientific_name": "Oriolus xanthornus",
    "description": "A brilliant golden bird with a jet-black hood and a pink bill; its liquid whistles carry through leafy gardens.",
@@ -390,6 +405,7 @@
   },
   {
    "id": "black-winged-stilt",
+   "url": "https://birds.roshnisubudhi.com/#black-winged-stilt",
    "name": "Black-winged Stilt",
    "scientific_name": "Himantopus himantopus",
    "description": "An elegant black-and-white wader on absurdly long pink legs, which trail far behind its tail in flight.",
@@ -416,6 +432,7 @@
   },
   {
    "id": "blue-tailed-bee-eater",
+   "url": "https://birds.roshnisubudhi.com/#blue-tailed-bee-eater",
    "name": "Blue-tailed Bee-eater",
    "scientific_name": "Merops philippinus",
    "description": "A slim green bee-eater with a chestnut throat and a sky-blue rump and tail, hawking dragonflies over water in graceful loops.",
@@ -441,6 +458,7 @@
   },
   {
    "id": "brahminy-kite",
+   "url": "https://birds.roshnisubudhi.com/#brahminy-kite",
    "name": "Brahminy Kite",
    "scientific_name": "Haliastur indus",
    "description": "A handsome chestnut raptor with a clean white head and breast, sacred to Vishnu and usually found near water.",
@@ -468,6 +486,7 @@
   },
   {
    "id": "bronze-winged-jacana",
+   "url": "https://birds.roshnisubudhi.com/#bronze-winged-jacana",
    "name": "Bronze-winged Jacana",
    "scientific_name": "Metopidius indicus",
    "description": "A lily-trotter whose enormously long toes spread its weight so it can walk on floating leaves; a white eyebrow cuts across its glossy black head.",
@@ -494,6 +513,7 @@
   },
   {
    "id": "brown-rock-chat",
+   "url": "https://birds.roshnisubudhi.com/#brown-rock-chat",
    "name": "Brown Rock Chat",
    "scientific_name": "Oenanthe fusca",
    "description": "A plain brown chat that loves old forts, rubble and buildings, flicking its tail as it hops between stones.",
@@ -521,6 +541,7 @@
   },
   {
    "id": "california-quail",
+   "url": "https://birds.roshnisubudhi.com/#california-quail",
    "name": "California Quail",
    "scientific_name": "Callipepla californica",
    "description": "A plump quail with a scaly belly and a comma-shaped topknot that bobs as it walks; introduced to New Zealand from America.",
@@ -546,6 +567,7 @@
   },
   {
    "id": "canada-goose",
+   "url": "https://birds.roshnisubudhi.com/#canada-goose",
    "name": "Canada Goose",
    "scientific_name": "Branta canadensis",
    "description": "A big brown goose with a black neck and white chinstrap, introduced to New Zealand and now common on its lakes.",
@@ -571,6 +593,7 @@
   },
   {
    "id": "chestnut-headed-bee-eater",
+   "url": "https://birds.roshnisubudhi.com/#chestnut-headed-bee-eater",
    "name": "Chestnut-headed Bee-eater",
    "scientific_name": "Merops leschenaulti",
    "description": "A bee-eater of forest edges with a rich chestnut crown and a buttery-yellow throat, lacking the long tail streamers of its cousins.",
@@ -596,6 +619,7 @@
   },
   {
    "id": "cinereous-tit",
+   "url": "https://birds.roshnisubudhi.com/#cinereous-tit",
    "name": "Cinereous Tit",
    "scientific_name": "Parus cinereus",
    "description": "A busy black-capped acrobat with bright white cheeks, often hanging upside down to pick insects off twigs.",
@@ -621,6 +645,7 @@
   },
   {
    "id": "common-cuckoo",
+   "url": "https://birds.roshnisubudhi.com/#common-cuckoo",
    "name": "Common Cuckoo",
    "scientific_name": "Cuculus canorus",
    "description": "The original ‘cuckoo’: a grey, hawk-like migrant famous for laying its eggs in other birds’ nests.",
@@ -644,6 +669,7 @@
   },
   {
    "id": "common-flameback",
+   "url": "https://birds.roshnisubudhi.com/#common-flameback",
    "name": "Common Flameback",
    "scientific_name": "Dinopium javanense",
    "description": "A golden-backed woodpecker with a flaming red crest, drumming its way up tree trunks in pairs.",
@@ -679,6 +705,7 @@
   },
   {
    "id": "common-hawk-cuckoo",
+   "url": "https://birds.roshnisubudhi.com/#common-hawk-cuckoo",
    "name": "Common Hawk-cuckoo",
    "scientific_name": "Hierococcyx varius",
    "description": "The ‘brain-fever bird’, whose maddening rising call fills Indian summers; it looks remarkably like a shikra.",
@@ -705,6 +732,7 @@
   },
   {
    "id": "common-iora",
+   "url": "https://birds.roshnisubudhi.com/#common-iora",
    "name": "Common Iora",
    "scientific_name": "Aegithina tiphia",
    "description": "A small, bright yellow-and-green songbird with white-barred black wings, often heard whistling from the canopy before it is seen.",
@@ -730,6 +758,7 @@
   },
   {
    "id": "common-kingfisher",
+   "url": "https://birds.roshnisubudhi.com/#common-kingfisher",
    "name": "Common Kingfisher",
    "scientific_name": "Alcedo atthis",
    "description": "A sparrow-sized flash of electric blue and orange that plunges headfirst into still water for small fish.",
@@ -756,6 +785,7 @@
   },
   {
    "id": "common-moorhen",
+   "url": "https://birds.roshnisubudhi.com/#common-moorhen",
    "name": "Common Moorhen",
    "scientific_name": "Gallinula chloropus",
    "description": "A dark waterbird with a red forehead shield and a yellow-tipped bill, nervously flicking its white undertail as it swims.",
@@ -781,6 +811,7 @@
   },
   {
    "id": "common-tailorbird",
+   "url": "https://birds.roshnisubudhi.com/#common-tailorbird",
    "name": "Common Tailorbird",
    "scientific_name": "Orthotomus sutorius",
    "description": "A tiny green warbler with a rusty cap and a cocked tail that sews leaves together with plant fibre to make its nest.",
@@ -806,6 +837,7 @@
   },
   {
    "id": "coppersmith-barbet",
+   "url": "https://birds.roshnisubudhi.com/#coppersmith-barbet",
    "name": "Coppersmith Barbet",
    "scientific_name": "Psilopogon haemacephalus",
    "description": "A small green barbet with a crimson forehead, named for its endless metallic ‘tuk-tuk-tuk’, like a coppersmith hammering metal.",
@@ -838,6 +870,7 @@
   },
   {
    "id": "crested-serpent-eagle",
+   "url": "https://birds.roshnisubudhi.com/#crested-serpent-eagle",
    "name": "Crested Serpent Eagle",
    "scientific_name": "Spilornis cheela",
    "description": "A broad-winged forest eagle with a yellow face and a puffy black-and-white crest, specialising in hunting snakes.",
@@ -863,6 +896,7 @@
   },
   {
    "id": "eastern-red-rumped-swallow",
+   "url": "https://birds.roshnisubudhi.com/#eastern-red-rumped-swallow",
    "name": "Eastern Red-rumped Swallow",
    "scientific_name": "Cecropis daurica",
    "description": "A blue-black swallow with a rusty rump and nape and finely streaked buff underparts, often seen gliding low over fields and building mud nests under bridges.",
@@ -888,6 +922,7 @@
   },
   {
    "id": "egret",
+   "url": "https://birds.roshnisubudhi.com/#egret",
    "name": "Egret",
    "scientific_name": "Ardeidae",
    "description": "A graceful all-white heron, stalking the shallows on long dark legs and spearing fish with a dagger-sharp bill.",
@@ -914,6 +949,7 @@
   },
   {
    "id": "egyptian-vulture",
+   "url": "https://birds.roshnisubudhi.com/#egyptian-vulture",
    "name": "Egyptian Vulture",
    "scientific_name": "Neophron percnopterus",
    "description": "A small, globally endangered vulture with dirty-white plumage, black flight feathers and a bare yellow face — famous for using stones to crack open eggs.",
@@ -939,6 +975,7 @@
   },
   {
    "id": "eurasian-blackbird",
+   "url": "https://birds.roshnisubudhi.com/#eurasian-blackbird",
    "name": "Eurasian Blackbird",
    "scientific_name": "Turdus merula",
    "description": "A glossy black thrush with an orange bill, introduced to New Zealand, where its mellow song fills gardens at dusk.",
@@ -964,6 +1001,7 @@
   },
   {
    "id": "eurasian-coot",
+   "url": "https://birds.roshnisubudhi.com/#eurasian-coot",
    "name": "Eurasian Coot",
    "scientific_name": "Fulica atra",
    "description": "A round, sooty waterbird with a gleaming white bill and forehead shield, often diving and squabbling on lakes.",
@@ -989,6 +1027,7 @@
   },
   {
    "id": "eurasian-spoonbill",
+   "url": "https://birds.roshnisubudhi.com/#eurasian-spoonbill",
    "name": "Eurasian Spoonbill",
    "scientific_name": "Platalea leucorodia",
    "description": "An all-white wader with a flat, spoon-tipped bill that it sweeps side to side through shallow water to catch prey.",
@@ -1014,6 +1053,7 @@
   },
   {
    "id": "eurasian-wryneck",
+   "url": "https://birds.roshnisubudhi.com/#eurasian-wryneck",
    "name": "Eurasian Wryneck",
    "scientific_name": "Jynx torquilla",
    "description": "A bark-patterned relative of woodpeckers that twists its neck like a snake to startle predators.",
@@ -1037,6 +1077,7 @@
   },
   {
    "id": "european-greenfinch",
+   "url": "https://birds.roshnisubudhi.com/#european-greenfinch",
    "name": "European Greenfinch",
    "scientific_name": "Chloris chloris",
    "description": "A chunky olive-green finch with yellow wing flashes and a pale, nut-cracking bill, introduced to New Zealand from Europe.",
@@ -1062,6 +1103,7 @@
   },
   {
    "id": "european-roller",
+   "url": "https://birds.roshnisubudhi.com/#european-roller",
    "name": "European Roller",
    "scientific_name": "Coracias garrulus",
    "description": "A turquoise-and-chestnut migrant that passes through India each autumn between Europe and Africa.",
@@ -1088,6 +1130,7 @@
   },
   {
    "id": "glossy-ibis",
+   "url": "https://birds.roshnisubudhi.com/#glossy-ibis",
    "name": "Glossy Ibis",
    "scientific_name": "Plegadis falcinellus",
    "description": "From afar it looks black, but in sunlight its plumage shimmers bronze, maroon and green.",
@@ -1114,6 +1157,7 @@
   },
   {
    "id": "great-cormorant",
+   "url": "https://birds.roshnisubudhi.com/#great-cormorant",
    "name": "Great Cormorant",
    "scientific_name": "Phalacrocorax carbo",
    "description": "The largest cormorant, a powerful underwater fisher that perches with its wings held wide to dry.",
@@ -1146,6 +1190,7 @@
   },
   {
    "id": "greater-coucal",
+   "url": "https://birds.roshnisubudhi.com/#greater-coucal",
    "name": "Greater Coucal",
    "scientific_name": "Centropus sinensis",
    "description": "A big, crow-like cuckoo with glossy black plumage, chestnut wings and ruby eyes; its deep, booming 'coop-coop-coop' carries far.",
@@ -1169,6 +1214,7 @@
   },
   {
    "id": "green-sandpiper",
+   "url": "https://birds.roshnisubudhi.com/#green-sandpiper",
    "name": "Green Sandpiper",
    "scientific_name": "Tringa ochropus",
    "description": "A dark, olive-brown sandpiper that bursts up from muddy edges with a ringing 'tlueet', flashing a bright white rump.",
@@ -1192,6 +1238,7 @@
   },
   {
    "id": "grey-gerygone",
+   "url": "https://birds.roshnisubudhi.com/#grey-gerygone",
    "name": "Grey Gerygone",
    "scientific_name": "Gerygone igata",
    "description": "A tiny grey-brown warbler, New Zealand's riroriro, whose long, wistful trilling song is a sign of spring; it has a red eye and white tips to its tail.",
@@ -1217,6 +1264,7 @@
   },
   {
    "id": "grey-heron",
+   "url": "https://birds.roshnisubudhi.com/#grey-heron",
    "name": "Grey Heron",
    "scientific_name": "Ardea cinerea",
    "description": "A tall, patient grey heron with a black plume trailing from its head — the classic statue of the lake shore.",
@@ -1242,6 +1290,7 @@
   },
   {
    "id": "grey-wagtail",
+   "url": "https://birds.roshnisubudhi.com/#grey-wagtail",
    "name": "Grey Wagtail",
    "scientific_name": "Motacilla cinerea",
    "description": "A slim winter visitor with a lemon-yellow belly and an endlessly bobbing tail, usually found beside running streams.",
@@ -1267,6 +1316,7 @@
   },
   {
    "id": "grey-headed-swamphen",
+   "url": "https://birds.roshnisubudhi.com/#grey-headed-swamphen",
    "name": "Grey-headed Swamphen",
    "scientific_name": "Porphyrio poliocephalus",
    "description": "A big purple-blue rail with a massive red bill and shield, clambering through reeds on long red legs.",
@@ -1292,6 +1342,7 @@
   },
   {
    "id": "house-sparrow",
+   "url": "https://birds.roshnisubudhi.com/#house-sparrow",
    "name": "House Sparrow",
    "scientific_name": "Passer domesticus",
    "description": "The cheerful bird that has followed people around the world; males wear a grey cap and a black bib.",
@@ -1318,6 +1369,7 @@
   },
   {
    "id": "indian-golden-oriole",
+   "url": "https://birds.roshnisubudhi.com/#indian-golden-oriole",
    "name": "Indian Golden Oriole",
    "scientific_name": "Oriolus kundoo",
    "description": "A brilliant golden bird with a black eye-stripe, more often heard than seen as it whistles from the canopy.",
@@ -1355,6 +1407,7 @@
   },
   {
    "id": "indian-grey-hornbill",
+   "url": "https://birds.roshnisubudhi.com/#indian-grey-hornbill",
    "name": "Indian Grey Hornbill",
    "scientific_name": "Ocyceros birostris",
    "description": "A grey hornbill with a curved black bill and a small casque, flying in loose, undulating lines between fruiting trees.",
@@ -1391,6 +1444,7 @@
   },
   {
    "id": "indian-koel",
+   "url": "https://birds.roshnisubudhi.com/#indian-koel",
    "name": "Indian Koel",
    "scientific_name": "Eudynamys scolopaceus",
    "description": "The voice of Indian summer. The female is brown and spotted white, the male glossy black — both have ruby-red eyes.",
@@ -1417,6 +1471,7 @@
   },
   {
    "id": "indian-paradise-flycatcher",
+   "url": "https://birds.roshnisubudhi.com/#indian-paradise-flycatcher",
    "name": "Indian Paradise Flycatcher",
    "scientific_name": "Terpsiphone paradisi",
    "description": "Males trail ribbon-like tail streamers up to three times their body length, in rufous or pure white, beneath a glossy black crested head.",
@@ -1449,6 +1504,7 @@
   },
   {
    "id": "indian-robin",
+   "url": "https://birds.roshnisubudhi.com/#indian-robin",
    "name": "Indian Robin",
    "scientific_name": "Saxicoloides fulicatus",
    "description": "A small black robin with a white shoulder patch and chestnut under its tail, which it holds cocked high over its back.",
@@ -1479,6 +1535,7 @@
   },
   {
    "id": "indian-roller",
+   "url": "https://birds.roshnisubudhi.com/#indian-roller",
    "name": "Indian Roller",
    "scientific_name": "Coracias benghalensis",
    "description": "Dull on a wire, dazzling in flight, when its wings explode in electric blues. It’s the state bird of Karnataka, Telangana and Odisha.",
@@ -1504,6 +1561,7 @@
   },
   {
    "id": "indian-silverbill",
+   "url": "https://birds.roshnisubudhi.com/#indian-silverbill",
    "name": "Indian Silverbill",
    "scientific_name": "Euodice malabarica",
    "description": "A soft sandy-brown finch with a stout silvery bill and a pointed black tail, living in small, sociable flocks.",
@@ -1530,6 +1588,7 @@
   },
   {
    "id": "indian-spot-billed-duck",
+   "url": "https://birds.roshnisubudhi.com/#indian-spot-billed-duck",
    "name": "Indian Spot-billed Duck",
    "scientific_name": "Anas poecilorhyncha",
    "description": "A large scalloped-brown duck with a black bill tipped bright yellow, common on Indian lakes year-round.",
@@ -1556,6 +1615,7 @@
   },
   {
    "id": "indian-spotted-eagle",
+   "url": "https://birds.roshnisubudhi.com/#indian-spotted-eagle",
    "name": "Indian Spotted Eagle",
    "scientific_name": "Clanga hastata",
    "description": "A medium-sized brown eagle with a wide gape and pale-spotted wings, hunting frogs and rodents over wetlands and farmland; it is globally threatened.",
@@ -1579,6 +1639,7 @@
   },
   {
    "id": "indian-stone-curlew",
+   "url": "https://birds.roshnisubudhi.com/#indian-stone-curlew",
    "name": "Indian Stone-curlew",
    "scientific_name": "Burhinus indicus",
    "description": "A cryptic, streaky-brown wader of dry ground with huge yellow eyes, it rests motionless by day and becomes active at dusk, calling with eerie wails.",
@@ -1604,6 +1665,7 @@
   },
   {
    "id": "indian-white-eye",
+   "url": "https://birds.roshnisubudhi.com/#indian-white-eye",
    "name": "Indian White-eye",
    "scientific_name": "Zosterops palpebrosus",
    "description": "A tiny yellow-green bird with a crisp white ring around its eye, moving through foliage in chattering flocks.",
@@ -1630,6 +1692,7 @@
   },
   {
    "id": "javan-myna",
+   "url": "https://birds.roshnisubudhi.com/#javan-myna",
    "name": "Javan Myna",
    "scientific_name": "Acridotheres javanicus",
    "description": "A sooty-grey myna with a yellow bill and legs and flashing white wing patches; introduced from Java, it is now one of Singapore’s commonest birds.",
@@ -1653,6 +1716,7 @@
   },
   {
    "id": "jungle-babbler",
+   "url": "https://birds.roshnisubudhi.com/#jungle-babbler",
    "name": "Jungle Babbler",
    "scientific_name": "Argya striata",
    "description": "A scruffy, earth-brown babbler with a pale eye that moves in noisy family groups of about seven, hence its nickname 'seven sisters'.",
@@ -1678,6 +1742,7 @@
   },
   {
    "id": "kea",
+   "url": "https://birds.roshnisubudhi.com/#kea",
    "name": "Kea",
    "scientific_name": "Nestor notabilis",
    "description": "A clever, mischievous olive-green parrot of the Southern Alps, notorious for dismantling car wipers; scarlet-orange glows under its wings.",
@@ -1704,6 +1769,7 @@
   },
   {
    "id": "kelp-gull",
+   "url": "https://birds.roshnisubudhi.com/#kelp-gull",
    "name": "Kelp Gull",
    "scientific_name": "Larus dominicanus",
    "description": "A big black-backed gull with a yellow bill marked by a red spot, which its chicks peck to ask for food.",
@@ -1729,6 +1795,7 @@
   },
   {
    "id": "kerer",
+   "url": "https://birds.roshnisubudhi.com/#kerer",
    "name": "Kererū",
    "scientific_name": "Hemiphaga novaeseelandiae",
    "description": "New Zealand’s huge, iridescent green-and-white pigeon, whose whooshing wingbeats you hear before you see it; it spreads the seeds of native trees.",
@@ -1754,6 +1821,7 @@
   },
   {
    "id": "kiwi",
+   "url": "https://birds.roshnisubudhi.com/#kiwi",
    "name": "Kiwi",
    "scientific_name": "Apteryx",
    "description": "New Zealand’s flightless national icon, with nostrils at the very tip of its long bill to sniff out worms at night.",
@@ -1777,6 +1845,7 @@
   },
   {
    "id": "lesser-whistling-duck",
+   "url": "https://birds.roshnisubudhi.com/#lesser-whistling-duck",
    "name": "Lesser Whistling Duck",
    "scientific_name": "Dendrocygna javanica",
    "description": "A long-necked chestnut duck that flies in noisy flocks, named for the wheezy whistling calls it gives on the wing.",
@@ -1802,6 +1871,7 @@
   },
   {
    "id": "little-grebe",
+   "url": "https://birds.roshnisubudhi.com/#little-grebe",
    "name": "Little Grebe",
    "scientific_name": "Tachybaptus ruficollis",
    "description": "A tiny, round diving bird with a chestnut neck that vanishes underwater in a blink and pops up somewhere else.",
@@ -1833,6 +1903,7 @@
   },
   {
    "id": "long-tailed-shrike",
+   "url": "https://birds.roshnisubudhi.com/#long-tailed-shrike",
    "name": "Long-tailed Shrike",
    "scientific_name": "Lanius schach",
    "description": "A bold, long-tailed shrike with a black mask and rufous back, and a skilled mimic of other birds’ calls.",
@@ -1856,6 +1927,7 @@
   },
   {
    "id": "malabar-grey-hornbill",
+   "url": "https://birds.roshnisubudhi.com/#malabar-grey-hornbill",
    "name": "Malabar Grey Hornbill",
    "scientific_name": "Ocyceros griseus",
    "description": "A Western Ghats endemic with a bright orange-red bill and no casque, its cackling laugh echoing through the forest.",
@@ -1881,6 +1953,7 @@
   },
   {
    "id": "malabar-pied-hornbill",
+   "url": "https://birds.roshnisubudhi.com/#malabar-pied-hornbill",
    "name": "Malabar Pied Hornbill",
    "scientific_name": "Anthracoceros coronatus",
    "description": "A spectacular black-and-white hornbill with a huge yellow casque, usually seen in pairs in Dandeli’s forests.",
@@ -1908,6 +1981,7 @@
   },
   {
    "id": "mallard",
+   "url": "https://birds.roshnisubudhi.com/#mallard",
    "name": "Mallard",
    "scientific_name": "Anas platyrhynchos",
    "description": "The ancestor of most farmyard ducks; females are mottled brown with a flash of blue on the wing.",
@@ -1933,6 +2007,7 @@
   },
   {
    "id": "muscovy-duck",
+   "url": "https://birds.roshnisubudhi.com/#muscovy-duck",
    "name": "Muscovy Duck",
    "scientific_name": "Cairina moschata",
    "description": "A large, heavy duck with red warty skin around the face, originally from Central and South America.",
@@ -1958,6 +2033,7 @@
   },
   {
    "id": "new-zealand-bellbird",
+   "url": "https://birds.roshnisubudhi.com/#new-zealand-bellbird",
    "name": "New Zealand Bellbird",
    "scientific_name": "Anthornis melanura",
    "description": "An olive-green honeyeater found only in New Zealand, whose clear song Captain Cook likened to small bells.",
@@ -1981,6 +2057,7 @@
   },
   {
    "id": "new-zealand-fantail",
+   "url": "https://birds.roshnisubudhi.com/#new-zealand-fantail",
    "name": "New Zealand Fantail",
    "scientific_name": "Rhipidura fuliginosa",
    "description": "A tiny, restless flycatcher that fans its tail and follows walkers to snap up the insects they disturb.",
@@ -2006,6 +2083,7 @@
   },
   {
    "id": "new-zealand-scaup",
+   "url": "https://birds.roshnisubudhi.com/#new-zealand-scaup",
    "name": "New Zealand Scaup",
    "scientific_name": "Aythya novaeseelandiae",
    "description": "A small, dark diving duck found only in New Zealand; the male has striking golden-yellow eyes.",
@@ -2031,6 +2109,7 @@
   },
   {
    "id": "oriental-magpie-robin",
+   "url": "https://birds.roshnisubudhi.com/#oriental-magpie-robin",
    "name": "Oriental Magpie-robin",
    "scientific_name": "Copsychus saularis",
    "description": "A black-and-white songster that holds its tail cocked high as it sings from rooftops — Bangladesh’s national bird.",
@@ -2056,6 +2135,7 @@
   },
   {
    "id": "pacific-swallow",
+   "url": "https://birds.roshnisubudhi.com/#pacific-swallow",
    "name": "Pacific Swallow",
    "scientific_name": "Hirundo tahitica",
    "description": "A small glossy-blue swallow with a rusty throat, hawking insects over coasts and towns across Southeast Asia.",
@@ -2081,6 +2161,7 @@
   },
   {
    "id": "paddyfield-pipit",
+   "url": "https://birds.roshnisubudhi.com/#paddyfield-pipit",
    "name": "Paddyfield Pipit",
    "scientific_name": "Anthus rufulus",
    "description": "A streaky brown bird of grassland that runs along the ground and bobs its tail — easily mistaken for a lark.",
@@ -2107,6 +2188,7 @@
   },
   {
    "id": "painted-stork",
+   "url": "https://birds.roshnisubudhi.com/#painted-stork",
    "name": "Painted Stork",
    "scientific_name": "Mycteria leucocephala",
    "description": "A large stork with a waxy yellow bill, bare orange face and pink feathers above its tail, as if brushed with watercolour.",
@@ -2138,6 +2220,7 @@
   },
   {
    "id": "pale-billed-flowerpecker",
+   "url": "https://birds.roshnisubudhi.com/#pale-billed-flowerpecker",
    "name": "Pale-billed Flowerpecker",
    "scientific_name": "Dicaeum erythrorhynchos",
    "description": "One of India’s smallest birds, a plain olive-grey dot with a pale pink bill that feeds on mistletoe berries.",
@@ -2163,6 +2246,7 @@
   },
   {
    "id": "paradise-shelduck",
+   "url": "https://birds.roshnisubudhi.com/#paradise-shelduck",
    "name": "Paradise Shelduck",
    "scientific_name": "Tadorna variegata",
    "description": "A New Zealand endemic where, unusually, the female is the showier one: chestnut with a white head, while the male is dark grey.",
@@ -2188,6 +2272,7 @@
   },
   {
    "id": "pelican",
+   "url": "https://birds.roshnisubudhi.com/#pelican",
    "name": "Pelican",
    "scientific_name": "Pelecanus",
    "description": "A huge waterbird with an expandable throat pouch; on Bengaluru’s lakes, spot-billed pelicans fish together in slow, coordinated groups.",
@@ -2215,6 +2300,7 @@
   },
   {
    "id": "pied-bushchat",
+   "url": "https://birds.roshnisubudhi.com/#pied-bushchat",
    "name": "Pied Bushchat",
    "scientific_name": "Saxicola caprata",
    "description": "A small black chat with a white wing patch, perching upright on bush tops and fence posts across open country.",
@@ -2240,6 +2326,7 @@
   },
   {
    "id": "pied-kingfisher",
+   "url": "https://birds.roshnisubudhi.com/#pied-kingfisher",
    "name": "Pied Kingfisher",
    "scientific_name": "Ceryle rudis",
    "description": "A black-and-white kingfisher that hovers like a kestrel over water before diving straight down for fish.",
@@ -2265,6 +2352,7 @@
   },
   {
    "id": "pied-shag",
+   "url": "https://birds.roshnisubudhi.com/#pied-shag",
    "name": "Pied Shag",
    "scientific_name": "Phalacrocorax varius",
    "description": "A sleek black-and-white cormorant that nests in coastal trees and fishes in sheltered harbours.",
@@ -2290,6 +2378,7 @@
   },
   {
    "id": "pied-wagtail",
+   "url": "https://birds.roshnisubudhi.com/#pied-wagtail",
    "name": "Pied Wagtail",
    "scientific_name": "Motacilla maderaspatensis",
    "description": "A boldly pied wagtail with a white eyebrow, fond of rooftops, swimming pools and riverside rocks.",
@@ -2322,6 +2411,7 @@
   },
   {
    "id": "plain-prinia",
+   "url": "https://birds.roshnisubudhi.com/#plain-prinia",
    "name": "Plain Prinia",
    "scientific_name": "Prinia inornata",
    "description": "A plain, buff-brown warbler with a long, often-cocked tail, buzzing like an insect from tall grass.",
@@ -2350,6 +2440,7 @@
   },
   {
    "id": "plum-headed-parakeet",
+   "url": "https://birds.roshnisubudhi.com/#plum-headed-parakeet",
    "name": "Plum-headed Parakeet",
    "scientific_name": "Psittacula cyanocephala",
    "description": "A slender green parakeet; the male wears a head of plum-rose fading to blue, above a long white-tipped tail.",
@@ -2375,6 +2466,7 @@
   },
   {
    "id": "purple-heron",
+   "url": "https://birds.roshnisubudhi.com/#purple-heron",
    "name": "Purple Heron",
    "scientific_name": "Ardea purpurea",
    "description": "A slender, snake-necked heron in chestnut and slate that skulks in reedbeds more than its grey cousin.",
@@ -2407,6 +2499,7 @@
   },
   {
    "id": "purple-sunbird",
+   "url": "https://birds.roshnisubudhi.com/#purple-sunbird",
    "name": "Purple Sunbird",
    "scientific_name": "Cinnyris asiaticus",
    "description": "In breeding season the male turns entirely glossy purple-black; it sips nectar with a curved bill and often hangs upside down.",
@@ -2433,6 +2526,7 @@
   },
   {
    "id": "purple-rumped-sunbird",
+   "url": "https://birds.roshnisubudhi.com/#purple-rumped-sunbird",
    "name": "Purple-rumped Sunbird",
    "scientific_name": "Leptocoma zeylonica",
    "description": "A tiny sunbird; the male is a patchwork of maroon, emerald and lemon-yellow, often hovering briefly at flowers.",
@@ -2465,6 +2559,7 @@
   },
   {
    "id": "red-avadavat",
+   "url": "https://birds.roshnisubudhi.com/#red-avadavat",
    "name": "Red Avadavat",
    "scientific_name": "Amandava amandava",
    "description": "A tiny finch; breeding males turn crimson sprinkled with white stars, like embers.",
@@ -2505,6 +2600,7 @@
   },
   {
    "id": "red-billed-gull",
+   "url": "https://birds.roshnisubudhi.com/#red-billed-gull",
    "name": "Red-billed Gull",
    "scientific_name": "Chroicocephalus novaehollandiae",
    "description": "A small, neat gull with a bright red bill and legs — the familiar beach gull of New Zealand, where it’s called the red-billed gull.",
@@ -2530,6 +2626,7 @@
   },
   {
    "id": "red-naped-ibis",
+   "url": "https://birds.roshnisubudhi.com/#red-naped-ibis",
    "name": "Red-naped Ibis",
    "scientific_name": "Pseudibis papillosa",
    "description": "A dark ibis of dry fields and lake edges, with a bald black head crowned by a patch of red warts and a white shoulder flash.",
@@ -2556,6 +2653,7 @@
   },
   {
    "id": "red-vented-bulbul",
+   "url": "https://birds.roshnisubudhi.com/#red-vented-bulbul",
    "name": "Red-vented Bulbul",
    "scientific_name": "Pycnonotus cafer",
    "description": "A dark, scaly-backed bulbul with a short black crest and a crimson patch under the tail; one of India's most familiar garden birds.",
@@ -2579,6 +2677,7 @@
   },
   {
    "id": "red-wattled-lapwing",
+   "url": "https://birds.roshnisubudhi.com/#red-wattled-lapwing",
    "name": "Red-wattled Lapwing",
    "scientific_name": "Vanellus indicus",
    "description": "A long-legged plover with a red wattle in front of each eye; its shrill ‘did-he-do-it’ alarm call is one of India’s most familiar sounds.",
@@ -2602,6 +2701,7 @@
   },
   {
    "id": "red-whiskered-bulbul",
+   "url": "https://birds.roshnisubudhi.com/#red-whiskered-bulbul",
    "name": "Red-whiskered Bulbul",
    "scientific_name": "Pycnonotus jocosus",
    "description": "A cheerful bulbul with a tall black crest, a red ‘whisker’ behind the eye and a red patch under the tail.",
@@ -2627,6 +2727,7 @@
   },
   {
    "id": "river-tern",
+   "url": "https://birds.roshnisubudhi.com/#river-tern",
    "name": "River Tern",
    "scientific_name": "Sterna aurantia",
    "description": "A slender grey-and-white tern with a black cap and a bright yellow dagger of a bill, diving headfirst into rivers for fish.",
@@ -2650,6 +2751,7 @@
   },
   {
    "id": "rose-ringed-parakeet",
+   "url": "https://birds.roshnisubudhi.com/#rose-ringed-parakeet",
    "name": "Rose-ringed Parakeet",
    "scientific_name": "Psittacula krameri",
    "description": "A bright green, long-tailed parakeet with a red hooked bill; males wear a thin black-and-rose ring around the neck.",
@@ -2673,6 +2775,7 @@
   },
   {
    "id": "rosy-starling",
+   "url": "https://birds.roshnisubudhi.com/#rosy-starling",
    "name": "Rosy Starling",
    "scientific_name": "Pastor roseus",
    "description": "A winter visitor from Central Asia in pink and glossy black, arriving in huge, swirling flocks.",
@@ -2698,6 +2801,7 @@
   },
   {
    "id": "scaly-breasted-munia",
+   "url": "https://birds.roshnisubudhi.com/#scaly-breasted-munia",
    "name": "Scaly-breasted Munia",
    "scientific_name": "Lonchura punctulata",
    "description": "A small chocolate-brown finch whose white belly is patterned with dark scallops, like fish scales.",
@@ -2725,6 +2829,7 @@
   },
   {
    "id": "scarlet-minivet",
+   "url": "https://birds.roshnisubudhi.com/#scarlet-minivet",
    "name": "Scarlet Minivet",
    "scientific_name": "Pericrocotus speciosus",
    "description": "Flames in the canopy: males are scarlet and black, females yellow and grey, moving through treetops in bright flocks.",
@@ -2751,6 +2856,7 @@
   },
   {
    "id": "shikra",
+   "url": "https://birds.roshnisubudhi.com/#shikra",
    "name": "Shikra",
    "scientific_name": "Accipiter badius",
    "description": "A small, fierce hawk with a grey back and finely barred chest that darts through trees to ambush lizards and birds.",
@@ -2777,6 +2883,7 @@
   },
   {
    "id": "silvereye",
+   "url": "https://birds.roshnisubudhi.com/#silvereye",
    "name": "Silvereye",
    "scientific_name": "Zosterops lateralis",
    "description": "A tiny olive bird with a bright white eye ring that flew across to New Zealand from Australia on its own in the 1800s.",
@@ -2802,6 +2909,7 @@
   },
   {
    "id": "south-island-robin",
+   "url": "https://birds.roshnisubudhi.com/#south-island-robin",
    "name": "South Island Robin",
    "scientific_name": "Petroica australis",
    "description": "A tame, inquisitive forest robin that often hops right up to walkers’ boots; found only in New Zealand.",
@@ -2827,6 +2935,7 @@
   },
   {
    "id": "spotted-owlet",
+   "url": "https://birds.roshnisubudhi.com/#spotted-owlet",
    "name": "Spotted Owlet",
    "scientific_name": "Athene brama",
    "description": "A small, wide-eyed owl that roosts in tree hollows and old buildings, bobbing its head comically as it stares at you.",
@@ -2853,6 +2962,7 @@
   },
   {
    "id": "swamp-harrier",
+   "url": "https://birds.roshnisubudhi.com/#swamp-harrier",
    "name": "Swamp Harrier",
    "scientific_name": "Circus approximans",
    "description": "A large brown hawk that quarters low over swamps and roadsides in New Zealand, often seen feeding on roadkill.",
@@ -2876,6 +2986,7 @@
   },
   {
    "id": "tickell-s-blue-flycatcher",
+   "url": "https://birds.roshnisubudhi.com/#tickell-s-blue-flycatcher",
    "name": "Tickell’s Blue Flycatcher",
    "scientific_name": "Cyornis tickelliae",
    "description": "A small flycatcher of the forest shade, deep blue above with an orange breast, singing a sweet tinkling song.",
@@ -2901,6 +3012,7 @@
   },
   {
    "id": "tomtit",
+   "url": "https://birds.roshnisubudhi.com/#tomtit",
    "name": "Tomtit",
    "scientific_name": "Petroica macrocephala",
    "description": "A tiny, big-headed New Zealand robin; the male is black above and white below, with a small white spot above the bill.",
@@ -2927,6 +3039,7 @@
   },
   {
    "id": "tricoloured-munia",
+   "url": "https://birds.roshnisubudhi.com/#tricoloured-munia",
    "name": "Tricoloured Munia",
    "scientific_name": "Lonchura malacca",
    "description": "A small finch in three neat colours — black head, chestnut back and white belly — usually in grassy wetlands.",
@@ -2953,6 +3066,7 @@
   },
   {
    "id": "t",
+   "url": "https://birds.roshnisubudhi.com/#t",
    "name": "Tūī",
    "scientific_name": "Prosthemadera novaeseelandiae",
    "description": "A glossy, iridescent honeyeater with a white ‘parson’s collar’ of throat tufts; it can sing two notes at once.",
@@ -2979,6 +3093,7 @@
   },
   {
    "id": "vernal-hanging-parrot",
+   "url": "https://birds.roshnisubudhi.com/#vernal-hanging-parrot",
    "name": "Vernal Hanging Parrot",
    "scientific_name": "Loriculus vernalis",
    "description": "A tiny green parrot that, uniquely, sleeps hanging upside down like a bat.",
@@ -3002,6 +3117,7 @@
   },
   {
    "id": "western-yellow-wagtail",
+   "url": "https://birds.roshnisubudhi.com/#western-yellow-wagtail",
    "name": "Western Yellow Wagtail",
    "scientific_name": "Motacilla flava",
    "description": "A slender winter visitor with bright yellow underparts and an olive back, wagging its tail as it walks through wet grass near grazing cattle.",
@@ -3028,6 +3144,7 @@
   },
   {
    "id": "white-browed-bulbul",
+   "url": "https://birds.roshnisubudhi.com/#white-browed-bulbul",
    "name": "White-browed Bulbul",
    "scientific_name": "Pycnonotus luteolus",
    "description": "An understated olive bulbul with a white eyebrow, whose loud, bubbling song bursts out of scrub and hedgerows.",
@@ -3053,6 +3170,7 @@
   },
   {
    "id": "white-cheeked-barbet",
+   "url": "https://birds.roshnisubudhi.com/#white-cheeked-barbet",
    "name": "White-cheeked Barbet",
    "scientific_name": "Psilopogon viridis",
    "description": "A green barbet of south India’s gardens with a white cheek stripe, calling a monotonous ‘kutroo-kutroo’ all day.",
@@ -3078,6 +3196,7 @@
   },
   {
    "id": "white-faced-heron",
+   "url": "https://birds.roshnisubudhi.com/#white-faced-heron",
    "name": "White-faced Heron",
    "scientific_name": "Egretta novaehollandiae",
    "description": "A slender blue-grey heron with a white face, now New Zealand’s most common heron, often found in paddocks and on shores.",
@@ -3103,6 +3222,7 @@
   },
   {
    "id": "white-rumped-shama",
+   "url": "https://birds.roshnisubudhi.com/#white-rumped-shama",
    "name": "White-rumped Shama",
    "scientific_name": "Copsychus malabaricus",
    "description": "A glossy black forest robin with a rich chestnut belly, a white rump and a very long tail; one of Asia's finest songsters.",
@@ -3126,6 +3246,7 @@
   },
   {
    "id": "white-spotted-fantail",
+   "url": "https://birds.roshnisubudhi.com/#white-spotted-fantail",
    "name": "White-spotted Fantail",
    "scientific_name": "Rhipidura albogularis",
    "description": "A restless little flycatcher of Indian woodland that fans and flicks its tail as it dances after insects; its dark breast is dotted with white spots.",
@@ -3151,6 +3272,7 @@
   },
   {
    "id": "white-throated-kingfisher",
+   "url": "https://birds.roshnisubudhi.com/#white-throated-kingfisher",
    "name": "White-throated Kingfisher",
    "scientific_name": "Halcyon smyrnensis",
    "description": "A loud chocolate-and-turquoise kingfisher with a huge red bill and white bib, hunting as often on land as in water.",
@@ -3176,6 +3298,7 @@
   },
   {
    "id": "wire-tailed-swallow",
+   "url": "https://birds.roshnisubudhi.com/#wire-tailed-swallow",
    "name": "Wire-tailed Swallow",
    "scientific_name": "Hirundo smithii",
    "description": "A gleaming blue-and-white swallow with a chestnut cap and two impossibly fine wires for a tail.",
@@ -3202,6 +3325,7 @@
   },
   {
    "id": "wood-sandpiper",
+   "url": "https://birds.roshnisubudhi.com/#wood-sandpiper",
    "name": "Wood Sandpiper",
    "scientific_name": "Tringa glareola",
    "description": "A delicate, spangled wader that migrates from Arctic Europe and Asia to spend the winter on India’s wetlands.",
@@ -3228,6 +3352,7 @@
   },
   {
    "id": "woolly-necked-stork",
+   "url": "https://birds.roshnisubudhi.com/#woolly-necked-stork",
    "name": "Woolly-necked Stork",
    "scientific_name": "Ciconia episcopus",
    "description": "A dark stork with a fluffy white neck that looks like a woolly scarf, usually walking slowly through fields and grassland.",
@@ -3269,6 +3394,7 @@
   },
   {
    "id": "yellow-vented-bulbul",
+   "url": "https://birds.roshnisubudhi.com/#yellow-vented-bulbul",
    "name": "Yellow-vented Bulbul",
    "scientific_name": "Pycnonotus goiavier",
    "description": "Singapore’s most familiar garden bird, a brown-and-white bulbul with a sunny yellow vent.",
@@ -3294,6 +3420,7 @@
   },
   {
    "id": "zitting-cisticola",
+   "url": "https://birds.roshnisubudhi.com/#zitting-cisticola",
    "name": "Zitting Cisticola",
    "scientific_name": "Cisticola juncidis",
    "description": "A tiny streaky warbler that zigzags over grassland calling ‘zit… zit… zit’ with each dip of its flight.",

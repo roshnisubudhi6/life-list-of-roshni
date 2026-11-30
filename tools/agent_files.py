@@ -44,6 +44,7 @@ def public(b):
     f = first(b)
     return {
         "id": b["id"],
+        "url": SITE + "#" + b["id"],
         "name": b["name"],
         "scientific_name": b.get("sci", ""),
         "description": b.get("desc", ""),
@@ -87,6 +88,7 @@ def main():
         "fields": {
             "first_spotted": "Earliest dated sighting (the day the species became a 'lifer').",
             "sightings[].date": "YYYY-MM-DD, or YYYY-MM / YYYY when only the month or year is known, or empty.",
+            "url": "Direct link to the bird on the website; opens its detail view.",
             "photos": "Roshni's own photographs. Please credit 'Roshni Subudhi' and link to the site if reused.",
         },
         "birds": birds,
@@ -112,11 +114,12 @@ def main():
          f"- [Website]({SITE}): the interactive gallery (needs JavaScript)",
          "",
          "## Birds", "",
+         "Each name links to that bird on the site (the link opens its page with photos and every sighting).", "",
          "Name (scientific name) — first spotted date, place · countries · number of sightings and photos", ""]
     for b in birds:
         f0 = b["first_spotted"]
         where = ", ".join(x for x in [f0["date"], f0["place"]] if x) or "date unknown"
-        L.append(f"- **{b['name']}** (*{b['scientific_name']}*) — first spotted {where} · "
+        L.append(f"- [{b['name']}]({b['url']}) (*{b['scientific_name']}*) — first spotted {where} · "
                  f"{', '.join(b['countries'])} · {len(b['sightings'])} sighting{'s' * (len(b['sightings']) != 1)}, "
                  f"{len(b['photos'])} photo{'s' * (len(b['photos']) != 1)}. {b['description']}"
                  + (f" Roshni’s note: {b['notes']}" if b["notes"] else ""))
@@ -146,6 +149,7 @@ def main():
             "@type": "ItemList", "name": "Bird species seen by Roshni", "numberOfItems": n,
             "itemListElement": [{
                 "@type": "ListItem", "position": i + 1,
+                "url": b["url"],
                 "item": {"@type": "Taxon", "name": b["name"], "alternateName": b["scientific_name"],
                          "taxonRank": "species"}}
                 for i, b in enumerate(birds)]},
@@ -158,7 +162,7 @@ def main():
             f'<script type="application/ld+json">{ld_txt}</script>'
             "<!--/agent:head-->")
     items = "".join(
-        f"<li><b>{esc(b['name'])}</b> (<i>{esc(b['scientific_name'])}</i>), first spotted "
+        f"<li><a href=\"#{esc(b['id'])}\">{esc(b['name'])}</a> (<i>{esc(b['scientific_name'])}</i>), first spotted "
         f"{esc(', '.join(x for x in [b['first_spotted']['date'], b['first_spotted']['place']] if x) or 'date unknown')}</li>" for b in birds)
     body = ("<!--agent:body--><noscript><main><h1>Life list of Roshni</h1>"
             f"<p>{esc(summary)} The full data is in <a href=\"birds.json\">birds.json</a> and "
