@@ -10,10 +10,10 @@
   "Singapore": 4
  },
  "latest_lifer": {
-  "id": "barn-owl",
-  "name": "Barn Owl",
+  "id": "common-hoopoe",
+  "name": "Common Hoopoe",
   "date": "2026-12-06",
-  "place": "",
+  "place": "Vibhutipura Lake, Bengaluru",
   "country": "India"
  },
  "fields": {
@@ -191,7 +191,7 @@
    "description": "A ghostly pale owl with a heart-shaped face, hunting rodents on silent wings over fields and around old buildings at night.",
    "notes": "Seen it multiple times in flight!",
    "first_spotted": {
-    "date": "2026-12-06",
+    "date": "2026-01",
     "place": "",
     "country": "India"
    },
@@ -200,7 +200,7 @@
    ],
    "sightings": [
     {
-     "date": "2026-12-06",
+     "date": "2026-01",
      "place": "",
      "country": "India"
     }
