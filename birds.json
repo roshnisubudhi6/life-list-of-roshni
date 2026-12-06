@@ -1,11 +1,11 @@
 {
  "title": "Life list of Roshni",
  "url": "https://birds.roshnisubudhi.com/",
- "description": "Roshni’s bird life list: 132 species seen across India, New Zealand and Singapore, with sighting dates, places and her own photos.",
+ "description": "Roshni’s bird life list: 133 species seen across India, New Zealand and Singapore, with sighting dates, places and her own photos.",
  "updated": "2026-12-06",
- "species_count": 132,
+ "species_count": 133,
  "species_by_country": {
-  "India": 101,
+  "India": 102,
   "New Zealand": 28,
   "Singapore": 4
  },
@@ -856,6 +856,30 @@
    "photos": [
     "https://birds.roshnisubudhi.com/photos/common-moorhen-1.jpg"
    ]
+  },
+  {
+   "id": "common-myna",
+   "url": "https://birds.roshnisubudhi.com/#common-myna",
+   "name": "Common Myna",
+   "scientific_name": "Acridotheres tristis",
+   "description": "A confident brown myna with a black head and a bare yellow patch behind the eye; it walks rather than hops and thrives wherever people live.",
+   "notes": "Seen since childhood, but 2025 marks the first real spotting.",
+   "first_spotted": {
+    "date": "2025",
+    "place": "",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2025",
+     "place": "",
+     "country": "India"
+    }
+   ],
+   "photos": []
   },
   {
    "id": "common-tailorbird",
@@ -3121,8 +3145,8 @@
    "description": "A small flycatcher of the forest shade, deep blue above with an orange breast, singing a sweet tinkling song.",
    "notes": "",
    "first_spotted": {
-    "date": "2026-06-30",
-    "place": "Dandeli",
+    "date": "2025",
+    "place": "Coorg",
     "country": "India"
    },
    "countries": [
@@ -3130,8 +3154,13 @@
    ],
    "sightings": [
     {
-     "date": "2026-06-30",
+     "date": "2026-06-28",
      "place": "Dandeli",
+     "country": "India"
+    },
+    {
+     "date": "2025",
+     "place": "Coorg",
      "country": "India"
     }
    ],

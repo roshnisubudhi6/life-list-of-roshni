@@ -1,9 +1,9 @@
 # Life list of Roshni
 
-> Roshni’s bird life list: 132 species seen across India, New Zealand and Singapore, with sighting dates, places and her own photos. The site is a hand-painted, Monet-inspired gallery; every bird is drawn in code, so this file and birds.json are the easiest way to read the list.
+> Roshni’s bird life list: 133 species seen across India, New Zealand and Singapore, with sighting dates, places and her own photos. The site is a hand-painted, Monet-inspired gallery; every bird is drawn in code, so this file and birds.json are the easiest way to read the list.
 
-- Species seen: 132
-- By country: India 101, New Zealand 28, Singapore 4
+- Species seen: 133
+- By country: India 102, New Zealand 28, Singapore 4
 - Latest lifer: Common Hoopoe (2026-12-06, Vibhutipura Lake, Bengaluru)
 - Last updated: 2026-12-06
 - Owner: Roshni Subudhi. Photos are hers; please credit and link if you quote or reuse them.
@@ -50,6 +50,7 @@ Name (scientific name) — first spotted date, place · countries · number of s
 - [Common Iora](https://birds.roshnisubudhi.com/#common-iora) (*Aegithina tiphia*) — first spotted 2026-11-21, Ranganathittu Bird Sanctuary · India · 1 sighting, 1 photo. A small, bright yellow-and-green songbird with white-barred black wings, often heard whistling from the canopy before it is seen.
 - [Common Kingfisher](https://birds.roshnisubudhi.com/#common-kingfisher) (*Alcedo atthis*) — first spotted 2025-10-16, DBH Lake · India · 1 sighting, 2 photos. A sparrow-sized flash of electric blue and orange that plunges headfirst into still water for small fish. Roshni’s note: Its name says Common, but it’s uncommon to find — and smaller than the other kingfishers usually seen in India.
 - [Common Moorhen](https://birds.roshnisubudhi.com/#common-moorhen) (*Gallinula chloropus*) — first spotted 2026-02-22, Mullur Lake · India · 1 sighting, 1 photo. A dark waterbird with a red forehead shield and a yellow-tipped bill, nervously flicking its white undertail as it swims.
+- [Common Myna](https://birds.roshnisubudhi.com/#common-myna) (*Acridotheres tristis*) — first spotted 2025 · India · 1 sighting, 0 photos. A confident brown myna with a black head and a bare yellow patch behind the eye; it walks rather than hops and thrives wherever people live. Roshni’s note: Seen since childhood, but 2025 marks the first real spotting.
 - [Common Tailorbird](https://birds.roshnisubudhi.com/#common-tailorbird) (*Orthotomus sutorius*) — first spotted 2026-01-25, Saul Kere · India · 1 sighting, 1 photo. A tiny green warbler with a rusty cap and a cocked tail that sews leaves together with plant fibre to make its nest.
 - [Coppersmith Barbet](https://birds.roshnisubudhi.com/#coppersmith-barbet) (*Psilopogon haemacephalus*) — first spotted 2026-02-22, Mullur Lake · India · 2 sightings, 3 photos. A small green barbet with a crimson forehead, named for its endless metallic ‘tuk-tuk-tuk’, like a coppersmith hammering metal.
 - [Crested Serpent Eagle](https://birds.roshnisubudhi.com/#crested-serpent-eagle) (*Spilornis cheela*) — first spotted 2026-06-30, Dandeli · India · 1 sighting, 1 photo. A broad-winged forest eagle with a yellow face and a puffy black-and-white crest, specialising in hunting snakes.
@@ -133,7 +134,7 @@ Name (scientific name) — first spotted date, place · countries · number of s
 - [South Island Robin](https://birds.roshnisubudhi.com/#south-island-robin) (*Petroica australis*) — first spotted 2026-08-28, New Zealand · New Zealand · 1 sighting, 1 photo. A tame, inquisitive forest robin that often hops right up to walkers’ boots; found only in New Zealand.
 - [Spotted Owlet](https://birds.roshnisubudhi.com/#spotted-owlet) (*Athene brama*) — first spotted 2025-12-13, Lalbagh Botanical Garden · India · 1 sighting, 2 photos. A small, wide-eyed owl that roosts in tree hollows and old buildings, bobbing its head comically as it stares at you.
 - [Swamp Harrier](https://birds.roshnisubudhi.com/#swamp-harrier) (*Circus approximans*) — first spotted 2026-10-03, New Zealand · New Zealand · 1 sighting, 0 photos. A large brown hawk that quarters low over swamps and roadsides in New Zealand, often seen feeding on roadkill.
-- [Tickell’s Blue Flycatcher](https://birds.roshnisubudhi.com/#tickell-s-blue-flycatcher) (*Cyornis tickelliae*) — first spotted 2026-06-30, Dandeli · India · 1 sighting, 1 photo. A small flycatcher of the forest shade, deep blue above with an orange breast, singing a sweet tinkling song.
+- [Tickell’s Blue Flycatcher](https://birds.roshnisubudhi.com/#tickell-s-blue-flycatcher) (*Cyornis tickelliae*) — first spotted 2025, Coorg · India · 2 sightings, 1 photo. A small flycatcher of the forest shade, deep blue above with an orange breast, singing a sweet tinkling song.
 - [Tomtit](https://birds.roshnisubudhi.com/#tomtit) (*Petroica macrocephala*) — first spotted 2026-10-03, New Zealand · New Zealand · 1 sighting, 2 photos. A tiny, big-headed New Zealand robin; the male is black above and white below, with a small white spot above the bill.
 - [Tricoloured Munia](https://birds.roshnisubudhi.com/#tricoloured-munia) (*Lonchura malacca*) — first spotted 2026-07-21 · India · 1 sighting, 2 photos. A small finch in three neat colours — black head, chestnut back and white belly — usually in grassy wetlands.
 - [Tūī](https://birds.roshnisubudhi.com/#t) (*Prosthemadera novaeseelandiae*) — first spotted 2026-03-08, Wānaka, New Zealand · New Zealand · 1 sighting, 2 photos. A glossy, iridescent honeyeater with a white ‘parson’s collar’ of throat tufts; it can sing two notes at once.
