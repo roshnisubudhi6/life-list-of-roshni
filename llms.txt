@@ -1,9 +1,9 @@
 # Life list of Roshni
 
-> Roshni’s bird life list: 131 species seen across India, New Zealand and Singapore, with sighting dates, places and her own photos. The site is a hand-painted, Monet-inspired gallery; every bird is drawn in code, so this file and birds.json are the easiest way to read the list.
+> Roshni’s bird life list: 132 species seen across India, New Zealand and Singapore, with sighting dates, places and her own photos. The site is a hand-painted, Monet-inspired gallery; every bird is drawn in code, so this file and birds.json are the easiest way to read the list.
 
-- Species seen: 131
-- By country: India 100, New Zealand 28, Singapore 4
+- Species seen: 132
+- By country: India 101, New Zealand 28, Singapore 4
 - Latest lifer: Common Hoopoe (2026-12-06, Vibhutipura Lake, Bengaluru)
 - Last updated: 2026-12-06
 - Owner: Roshni Subudhi. Photos are hers; please credit and link if you quote or reuse them.
@@ -20,6 +20,7 @@ Each name links to that bird on the site (the link opens its page with photos an
 Name (scientific name) — first spotted date, place · countries · number of sightings and photos
 
 - [Albatross](https://birds.roshnisubudhi.com/#albatross) (*Diomedeidae*) — first spotted 2026-03-13, Kaikōura, New Zealand · New Zealand · 1 sighting, 1 photo. Ocean wanderers with the longest wingspans of any bird, able to glide for hours over the Southern Ocean with barely a wingbeat. Roshni’s note: Spotted this alongside a sperm whale in Kaikōura.
+- [Ashy Drongo](https://birds.roshnisubudhi.com/#ashy-drongo) (*Dicrurus leucophaeus*) — first spotted 2025, Bengaluru · India · 1 sighting, 0 photos. A slate-grey drongo with a deeply forked tail and ruby-red eyes, a winter visitor to south India that sallies out from tree tops after insects.
 - [Ashy Prinia](https://birds.roshnisubudhi.com/#ashy-prinia) (*Prinia socialis*) — first spotted 2026-06-30, Saul Kere · India · 1 sighting, 1 photo. A tiny, loud warbler with an ash-grey back and a long cocked tail; its sharp ‘zeet-zeet’ rings from garden hedges.
 - [Asian Green Bee-eater](https://birds.roshnisubudhi.com/#asian-green-bee-eater) (*Merops orientalis*) — first spotted 2025-12-28, Anandam World City · India · 2 sightings, 3 photos. A slender emerald jewel that sallies out from wires to snap up bees mid-air, then beats them against its perch before swallowing.
 - [Asian Openbill](https://birds.roshnisubudhi.com/#asian-openbill) (*Anastomus oscitans*) — first spotted 2025-10-16 · India · 1 sighting, 2 photos. A small stork named for the gap between its mandibles — the perfect tool for prising open apple snails.
@@ -80,7 +81,7 @@ Name (scientific name) — first spotted date, place · countries · number of s
 - [Indian Spot-billed Duck](https://birds.roshnisubudhi.com/#indian-spot-billed-duck) (*Anas poecilorhyncha*) — first spotted 2025-12-14, Lalbagh Botanical Garden · India · 1 sighting, 2 photos. A large scalloped-brown duck with a black bill tipped bright yellow, common on Indian lakes year-round.
 - [Indian Spotted Eagle](https://birds.roshnisubudhi.com/#indian-spotted-eagle) (*Clanga hastata*) — first spotted 2026-11-21, Ranganathittu Bird Sanctuary · India · 1 sighting, 0 photos. A medium-sized brown eagle with a wide gape and pale-spotted wings, hunting frogs and rodents over wetlands and farmland; it is globally threatened.
 - [Indian Stone-curlew](https://birds.roshnisubudhi.com/#indian-stone-curlew) (*Burhinus indicus*) — first spotted 2026-11-24, Ranganathittu Bird Sanctuary · India · 1 sighting, 1 photo. A cryptic, streaky-brown wader of dry ground with huge yellow eyes, it rests motionless by day and becomes active at dusk, calling with eerie wails.
-- [Indian White-eye](https://birds.roshnisubudhi.com/#indian-white-eye) (*Zosterops palpebrosus*) — first spotted 2025-06-16, Chikmagalur · India · 1 sighting, 2 photos. A tiny yellow-green bird with a crisp white ring around its eye, moving through foliage in chattering flocks.
+- [Indian White-eye](https://birds.roshnisubudhi.com/#indian-white-eye) (*Zosterops palpebrosus*) — first spotted 2025-06-16, Chikmagalur · India · 2 sightings, 2 photos. A tiny yellow-green bird with a crisp white ring around its eye, moving through foliage in chattering flocks.
 - [Javan Myna](https://birds.roshnisubudhi.com/#javan-myna) (*Acridotheres javanicus*) — first spotted 2026-08-15, Singapore · Singapore · 1 sighting, 0 photos. A sooty-grey myna with a yellow bill and legs and flashing white wing patches; introduced from Java, it is now one of Singapore’s commonest birds.
 - [Jungle Babbler](https://birds.roshnisubudhi.com/#jungle-babbler) (*Argya striata*) — first spotted 2026-11-21 · India · 1 sighting, 1 photo. A scruffy, earth-brown babbler with a pale eye that moves in noisy family groups of about seven, hence its nickname 'seven sisters'.
 - [Kea](https://birds.roshnisubudhi.com/#kea) (*Nestor notabilis*) — first spotted 2026-03-10, Franz Josef, New Zealand · New Zealand · 1 sighting, 2 photos. A clever, mischievous olive-green parrot of the Southern Alps, notorious for dismantling car wipers; scarlet-orange glows under its wings. Roshni’s note: The world’s only alpine parrot. We spotted this in Franz Josef.
