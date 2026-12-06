@@ -970,6 +970,18 @@
    "notion_title": "Common Myna",
    "bird_id": "common-myna",
    "photos_imported": []
+  },
+  "42ef1a93912c80c29229fb03c74373b9": {
+   "notion_title": "Pond Heron",
+   "bird_id": "indian-pond-heron",
+   "photos_imported": [
+    "1000298151.png"
+   ]
+  },
+  "42ef1a93912c80af96ffd940100c3a32": {
+   "notion_title": "Barn Owl",
+   "bird_id": "barn-owl",
+   "photos_imported": []
   }
  }
 }

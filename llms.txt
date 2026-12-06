@@ -1,10 +1,10 @@
 # Life list of Roshni
 
-> Roshni’s bird life list: 133 species seen across India, New Zealand and Singapore, with sighting dates, places and her own photos. The site is a hand-painted, Monet-inspired gallery; every bird is drawn in code, so this file and birds.json are the easiest way to read the list.
+> Roshni’s bird life list: 135 species seen across India, New Zealand and Singapore, with sighting dates, places and her own photos. The site is a hand-painted, Monet-inspired gallery; every bird is drawn in code, so this file and birds.json are the easiest way to read the list.
 
-- Species seen: 133
-- By country: India 102, New Zealand 28, Singapore 4
-- Latest lifer: Common Hoopoe (2026-12-06, Vibhutipura Lake, Bengaluru)
+- Species seen: 135
+- By country: India 104, New Zealand 28, Singapore 4
+- Latest lifer: Barn Owl (2026-12-06)
 - Last updated: 2026-12-06
 - Owner: Roshni Subudhi. Photos are hers; please credit and link if you quote or reuse them.
 
@@ -25,6 +25,7 @@ Name (scientific name) — first spotted date, place · countries · number of s
 - [Asian Green Bee-eater](https://birds.roshnisubudhi.com/#asian-green-bee-eater) (*Merops orientalis*) — first spotted 2025-12-28, Anandam World City · India · 2 sightings, 3 photos. A slender emerald jewel that sallies out from wires to snap up bees mid-air, then beats them against its perch before swallowing.
 - [Asian Openbill](https://birds.roshnisubudhi.com/#asian-openbill) (*Anastomus oscitans*) — first spotted 2025-10-16 · India · 1 sighting, 2 photos. A small stork named for the gap between its mandibles — the perfect tool for prising open apple snails.
 - [Australian Magpie](https://birds.roshnisubudhi.com/#australian-magpie) (*Gymnorhina tibicen*) — first spotted 2026-10-03, New Zealand · New Zealand · 1 sighting, 0 photos. A bold black-and-white songbird introduced to New Zealand, famous for its rich, flute-like carolling at dawn. Roshni’s note: No photo of this one yet.
+- [Barn Owl](https://birds.roshnisubudhi.com/#barn-owl) (*Tyto alba*) — first spotted 2026-12-06 · India · 1 sighting, 0 photos. A ghostly pale owl with a heart-shaped face, hunting rodents on silent wings over fields and around old buildings at night. Roshni’s note: Seen it multiple times in flight!
 - [Bay-backed Shrike](https://birds.roshnisubudhi.com/#bay-backed-shrike) (*Lanius vittatus*) — first spotted 2026-10-03, Hoskote · India · 1 sighting, 2 photos. A small shrike with a maroon back and a black bandit mask; it impales prey on thorns like a tiny butcher’s larder. Roshni’s note: My first proper birdwatching session, in Hoskote.
 - [Baya Weaver](https://birds.roshnisubudhi.com/#baya-weaver) (*Ploceus philippinus*) — first spotted 2026-07-19 · India · 1 sighting, 2 photos. The architect of Indian fields: males weave hanging, bottle-shaped nests from strips of grass and palm leaf. Roshni’s note: Watched them nesting.
 - [Black Drongo](https://birds.roshnisubudhi.com/#black-drongo) (*Dicrurus macrocercus*) — first spotted 2026-07-19, Muthanallur Lake · India · 1 sighting, 1 photo. A glossy black, fork-tailed bird that sits on wires and fence posts, boldly chasing off crows and even raptors. Roshni’s note: Clearest sighting came only after a year, at Muthanallur Lake.
@@ -76,6 +77,7 @@ Name (scientific name) — first spotted date, place · countries · number of s
 - [Indian Grey Hornbill](https://birds.roshnisubudhi.com/#indian-grey-hornbill) (*Ocyceros birostris*) — first spotted 2026-07-19, Muthanallur Lake · India · 3 sightings, 2 photos. A grey hornbill with a curved black bill and a small casque, flying in loose, undulating lines between fruiting trees.
 - [Indian Koel](https://birds.roshnisubudhi.com/#indian-koel) (*Eudynamys scolopaceus*) — first spotted 2026-10-02, Home balcony · India · 1 sighting, 2 photos. The voice of Indian summer. The female is brown and spotted white, the male glossy black — both have ruby-red eyes. Roshni’s note: A female, spotted from our balcony.
 - [Indian Paradise Flycatcher](https://birds.roshnisubudhi.com/#indian-paradise-flycatcher) (*Terpsiphone paradisi*) — first spotted 2026-01-26, Cubbon Park, Bengaluru · India · 2 sightings, 3 photos. Males trail ribbon-like tail streamers up to three times their body length, in rufous or pure white, beneath a glossy black crested head. Roshni’s note: Spotted a male at Cubbon Park. Spotted a rufous male at the parking of Ranganathittu Bird Sanctuary.
+- [Indian Pond Heron](https://birds.roshnisubudhi.com/#indian-pond-heron) (*Ardeola grayii*) — first spotted 2025 · India · 1 sighting, 1 photo. A hunched, streaky brown heron that seems to vanish against the mud, then flashes startling white wings when it takes off.
 - [Indian Robin](https://birds.roshnisubudhi.com/#indian-robin) (*Saxicoloides fulicatus*) — first spotted 2026-07-19, Ambience, Raipur · India · 2 sightings, 1 photo. A small black robin with a white shoulder patch and chestnut under its tail, which it holds cocked high over its back.
 - [Indian Roller](https://birds.roshnisubudhi.com/#indian-roller) (*Coracias benghalensis*) — first spotted 2025-12-28, Anandam World City · India · 1 sighting, 1 photo. Dull on a wire, dazzling in flight, when its wings explode in electric blues. It’s the state bird of Karnataka, Telangana and Odisha.
 - [Indian Silverbill](https://birds.roshnisubudhi.com/#indian-silverbill) (*Euodice malabarica*) — first spotted 2026-02-22, Mullur Lake · India · 1 sighting, 2 photos. A soft sandy-brown finch with a stout silvery bill and a pointed black tail, living in small, sociable flocks.
