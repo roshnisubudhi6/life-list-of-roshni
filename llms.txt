@@ -1,11 +1,11 @@
 # Life list of Roshni
 
-> Roshni’s bird life list: 135 species seen across India, New Zealand and Singapore, with sighting dates, places and her own photos. The site is a hand-painted, Monet-inspired gallery; every bird is drawn in code, so this file and birds.json are the easiest way to read the list.
+> Roshni’s bird life list: 136 species seen across India, New Zealand and Singapore, with sighting dates, places and her own photos. The site is a hand-painted, Monet-inspired gallery; every bird is drawn in code, so this file and birds.json are the easiest way to read the list.
 
-- Species seen: 135
-- By country: India 104, New Zealand 28, Singapore 4
-- Latest lifer: Common Hoopoe (2026-12-06, Vibhutipura Lake, Bengaluru)
-- Last updated: 2026-12-06
+- Species seen: 136
+- By country: India 105, New Zealand 28, Singapore 4
+- Latest lifer: Brown Shrike (2026-12-07, Saul Kere)
+- Last updated: 2026-12-07
 - Owner: Roshni Subudhi. Photos are hers; please credit and link if you quote or reuse them.
 
 ## Data
@@ -40,12 +40,13 @@ Name (scientific name) — first spotted date, place · countries · number of s
 - [Brahminy Kite](https://birds.roshnisubudhi.com/#brahminy-kite) (*Haliastur indus*) — first spotted 2025-12-13, Lalbagh Botanical Garden · India · 1 sighting, 3 photos. A handsome chestnut raptor with a clean white head and breast, sacred to Vishnu and usually found near water.
 - [Bronze-winged Jacana](https://birds.roshnisubudhi.com/#bronze-winged-jacana) (*Metopidius indicus*) — first spotted 2025-12-12, Saul Kere · India · 1 sighting, 2 photos. A lily-trotter whose enormously long toes spread its weight so it can walk on floating leaves; a white eyebrow cuts across its glossy black head.
 - [Brown Rock Chat](https://birds.roshnisubudhi.com/#brown-rock-chat) (*Oenanthe fusca*) — first spotted 2026-10-28, Ambience, Raipur · India · 1 sighting, 3 photos. A plain brown chat that loves old forts, rubble and buildings, flicking its tail as it hops between stones. Roshni’s note: These birds love artificial structures, stone piles, rubble and open rocky ground — this construction yard with stacked wood and a backhoe was ideal habitat.
+- [Brown Shrike](https://birds.roshnisubudhi.com/#brown-shrike) (*Lanius cristatus*) — first spotted 2026-12-07, Saul Kere · India · 1 sighting, 2 photos. A winter visitor from northern Asia: a brown shrike with a bold black mask and white brow that impales insects on thorns as a larder.
 - [California Quail](https://birds.roshnisubudhi.com/#california-quail) (*Callipepla californica*) — first spotted 2026-03-08, Wānaka, New Zealand · New Zealand · 1 sighting, 1 photo. A plump quail with a scaly belly and a comma-shaped topknot that bobs as it walks; introduced to New Zealand from America.
 - [Canada Goose](https://birds.roshnisubudhi.com/#canada-goose) (*Branta canadensis*) — first spotted 2026-03-14, New Zealand · New Zealand · 1 sighting, 1 photo. A big brown goose with a black neck and white chinstrap, introduced to New Zealand and now common on its lakes.
 - [Chestnut-headed Bee-eater](https://birds.roshnisubudhi.com/#chestnut-headed-bee-eater) (*Merops leschenaulti*) — first spotted 2026-06-27, Timber Yard, Dandeli · India · 1 sighting, 1 photo. A bee-eater of forest edges with a rich chestnut crown and a buttery-yellow throat, lacking the long tail streamers of its cousins.
 - [Cinereous Tit](https://birds.roshnisubudhi.com/#cinereous-tit) (*Parus cinereus*) — first spotted 2026-06-30, Saul Kere · India · 1 sighting, 1 photo. A busy black-capped acrobat with bright white cheeks, often hanging upside down to pick insects off twigs. Roshni’s note: Also called the Asian Tit.
 - [Common Cuckoo](https://birds.roshnisubudhi.com/#common-cuckoo) (*Cuculus canorus*) — first spotted 2026-10-03, Hoskote · India · 1 sighting, 0 photos. The original ‘cuckoo’: a grey, hawk-like migrant famous for laying its eggs in other birds’ nests.
-- [Common Flameback](https://birds.roshnisubudhi.com/#common-flameback) (*Dinopium javanense*) — first spotted 2025-10, Chikmagalur · India · 3 sightings, 1 photo. A golden-backed woodpecker with a flaming red crest, drumming its way up tree trunks in pairs. Roshni’s note: Third sighting, at Ranganathittu Bird Sanctuary, and finally managed to take photos.
+- [Common Flameback](https://birds.roshnisubudhi.com/#common-flameback) (*Dinopium javanense*) — first spotted 2025-10, Chikmagalur · India · 4 sightings, 2 photos. A golden-backed woodpecker with a flaming red crest, drumming its way up tree trunks in pairs. Roshni’s note: Third sighting, at Ranganathittu Bird Sanctuary, and finally managed to take photos.
 - [Common Hawk-cuckoo](https://birds.roshnisubudhi.com/#common-hawk-cuckoo) (*Hierococcyx varius*) — first spotted 2025-12-12, Saul Kere · India · 1 sighting, 2 photos. The ‘brain-fever bird’, whose maddening rising call fills Indian summers; it looks remarkably like a shikra.
 - [Common Hoopoe](https://birds.roshnisubudhi.com/#common-hoopoe) (*Upupa epops*) — first spotted 2026-12-06, Vibhutipura Lake, Bengaluru · India · 1 sighting, 0 photos. A cinnamon bird with zebra-barred wings, a long curved bill and a fan-shaped crest it flicks open when alarmed.
 - [Common Iora](https://birds.roshnisubudhi.com/#common-iora) (*Aegithina tiphia*) — first spotted 2026-11-21, Ranganathittu Bird Sanctuary · India · 1 sighting, 1 photo. A small, bright yellow-and-green songbird with white-barred black wings, often heard whistling from the canopy before it is seen.
