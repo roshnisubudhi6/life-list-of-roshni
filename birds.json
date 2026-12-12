@@ -1,19 +1,19 @@
 {
  "title": "Life list of Roshni",
  "url": "https://birds.roshnisubudhi.com/",
- "description": "Roshni’s bird life list: 138 species seen across India, New Zealand and Singapore, with sighting dates, places and her own photos.",
- "updated": "2026-12-07",
- "species_count": 138,
+ "description": "Roshni’s bird life list: 139 species seen across India, New Zealand and Singapore, with sighting dates, places and her own photos.",
+ "updated": "2026-12-12",
+ "species_count": 139,
  "species_by_country": {
-  "India": 107,
+  "India": 108,
   "New Zealand": 28,
   "Singapore": 4
  },
  "latest_lifer": {
-  "id": "blyths-reed-warbler",
-  "name": "Blyth's Reed Warbler",
-  "date": "2026-12-07",
-  "place": "Saul Kere",
+  "id": "little-ringed-plover",
+  "name": "Little Ringed Plover",
+  "date": "2026-12-12",
+  "place": "Vibhutipura Lake, Bengaluru",
   "country": "India"
  },
  "fields": {
@@ -1384,6 +1384,11 @@
    ],
    "sightings": [
     {
+     "date": "2026-12-12",
+     "place": "Vibhutipura Lake, Bengaluru",
+     "country": "India"
+    },
+    {
      "date": "2026-11-22",
      "place": "Kukkarahalli Lake, Mysore",
      "country": "India"
@@ -2088,6 +2093,30 @@
     "https://birds.roshnisubudhi.com/photos/little-grebe-1.jpg",
     "https://birds.roshnisubudhi.com/photos/little-grebe-2.jpg"
    ]
+  },
+  {
+   "id": "little-ringed-plover",
+   "url": "https://birds.roshnisubudhi.com/#little-ringed-plover",
+   "name": "Little Ringed Plover",
+   "scientific_name": "Charadrius dubius",
+   "description": "A small, sandy plover of muddy lake edges with a black breast band and a bright yellow ring around each eye; it runs, stops dead, then dashes off again.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2026-12-12",
+    "place": "Vibhutipura Lake, Bengaluru",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2026-12-12",
+     "place": "Vibhutipura Lake, Bengaluru",
+     "country": "India"
+    }
+   ],
+   "photos": []
   },
   {
    "id": "long-tailed-shrike",
