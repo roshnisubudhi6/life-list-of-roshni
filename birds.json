@@ -1394,7 +1394,10 @@
      "country": "India"
     }
    ],
-   "photos": []
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/green-sandpiper-1.jpg",
+    "https://birds.roshnisubudhi.com/photos/green-sandpiper-2.jpg"
+   ]
   },
   {
    "id": "grey-gerygone",
@@ -2116,7 +2119,9 @@
      "country": "India"
     }
    ],
-   "photos": []
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/little-ringed-plover-1.jpg"
+   ]
   },
   {
    "id": "long-tailed-shrike",
@@ -3673,7 +3678,8 @@
    ],
    "photos": [
     "https://birds.roshnisubudhi.com/photos/wood-sandpiper-1.jpg",
-    "https://birds.roshnisubudhi.com/photos/wood-sandpiper-2.jpg"
+    "https://birds.roshnisubudhi.com/photos/wood-sandpiper-2.jpg",
+    "https://birds.roshnisubudhi.com/photos/wood-sandpiper-3.jpg"
    ]
   },
   {

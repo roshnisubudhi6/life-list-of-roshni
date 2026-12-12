@@ -768,7 +768,8 @@
    "bird_id": "wood-sandpiper",
    "photos_imported": [
     "1000188170.jpg",
-    "1000188171.jpg"
+    "1000188171.jpg",
+    "1000300197.jpg"
    ]
   },
   "38ff1a93912c80b49ff8c448cbfe75bf": {
@@ -885,7 +886,10 @@
   "420f1a93912c8095a0a0ffab922bdfe4": {
    "notion_title": "Green Sandpiper",
    "bird_id": "green-sandpiper",
-   "photos_imported": []
+   "photos_imported": [
+    "1000300196.jpg",
+    "1000300195.jpg"
+   ]
   },
   "420f1a93912c80238116f8b516bc8b0d": {
    "notion_title": "Blue-tailed Bee-eater",
@@ -1013,7 +1017,9 @@
   "434f1a93912c808aa04bda2b52465518": {
    "notion_title": "Little ringed Plover",
    "bird_id": "little-ringed-plover",
-   "photos_imported": []
+   "photos_imported": [
+    "1000300203.png"
+   ]
   }
  }
 }
