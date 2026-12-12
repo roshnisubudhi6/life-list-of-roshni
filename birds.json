@@ -2578,7 +2578,7 @@
    "name": "Pied Bushchat",
    "scientific_name": "Saxicola caprata",
    "description": "A small black chat with a white wing patch, perching upright on bush tops and fence posts across open country.",
-   "notes": "",
+   "notes": "Photographed a female on 12 Dec 2026.",
    "first_spotted": {
     "date": "2026-07-19",
     "place": "",
@@ -2589,13 +2589,19 @@
    ],
    "sightings": [
     {
+     "date": "2026-12-12",
+     "place": "",
+     "country": "India"
+    },
+    {
      "date": "2026-07-19",
      "place": "",
      "country": "India"
     }
    ],
    "photos": [
-    "https://birds.roshnisubudhi.com/photos/pied-bushchat-1.jpg"
+    "https://birds.roshnisubudhi.com/photos/pied-bushchat-1.jpg",
+    "https://birds.roshnisubudhi.com/photos/pied-bushchat-2.jpg"
    ]
   },
   {
