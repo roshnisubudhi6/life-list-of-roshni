@@ -2174,7 +2174,11 @@
      "country": "India"
     }
    ],
-   "photos": []
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/long-tailed-shrike-1.jpg",
+    "https://birds.roshnisubudhi.com/photos/long-tailed-shrike-2.jpg",
+    "https://birds.roshnisubudhi.com/photos/long-tailed-shrike-3.jpg"
+   ]
   },
   {
    "id": "malabar-grey-hornbill",
@@ -2655,7 +2659,10 @@
      "country": "India"
     }
    ],
-   "photos": []
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/pied-cuckoo-1.jpg",
+    "https://birds.roshnisubudhi.com/photos/pied-cuckoo-2.jpg"
+   ]
   },
   {
    "id": "pied-kingfisher",
