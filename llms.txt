@@ -5,7 +5,7 @@
 - Species seen: 143
 - By country: India 112, New Zealand 28, Singapore 4
 - Latest lifer: Clamorous Reed Warbler (2026-12-13, Bellandur Lake, Bengaluru)
-- Last updated: 2026-12-13
+- Last updated: 2026-12-16
 - Owner: Roshni Subudhi. Photos are hers; please credit and link if you quote or reuse them.
 
 ## Data
@@ -117,7 +117,7 @@ Name (scientific name) — first spotted date, place · countries · number of s
 - [Paradise Shelduck](https://birds.roshnisubudhi.com/#paradise-shelduck) (*Tadorna variegata*) — first spotted 2026-10-03, New Zealand · New Zealand · 1 sighting, 1 photo. A New Zealand endemic where, unusually, the female is the showier one: chestnut with a white head, while the male is dark grey. Roshni’s note: Photographed both male and female.
 - [Pelican](https://birds.roshnisubudhi.com/#pelican) (*Pelecanus*) — first spotted 2025-10-07, Saul Kere · India · 1 sighting, 3 photos. A huge waterbird with an expandable throat pouch; on Bengaluru’s lakes, spot-billed pelicans fish together in slow, coordinated groups.
 - [Pied Bushchat](https://birds.roshnisubudhi.com/#pied-bushchat) (*Saxicola caprata*) — first spotted 2026-07-19 · India · 2 sightings, 2 photos. A small black chat with a white wing patch, perching upright on bush tops and fence posts across open country. Roshni’s note: Photographed a female on 12 Dec 2026.
-- [Pied Cuckoo](https://birds.roshnisubudhi.com/#pied-cuckoo) (*Clamator jacobinus*) — first spotted 2026-12-13, Bellandur Lake, Bengaluru · India · 1 sighting, 2 photos. A crested black-and-white cuckoo whose arrival in India is traditionally said to herald the monsoon rains.
+- [Pied Cuckoo](https://birds.roshnisubudhi.com/#pied-cuckoo) (*Clamator jacobinus*) — first spotted 2026-12-13, Bellandur Lake, Bengaluru · India · 1 sighting, 2 photos. A crested black-and-white cuckoo whose arrival in India is traditionally said to herald the monsoon rains. Roshni’s note: Also known as Jacobin Cuckoo.
 - [Pied Kingfisher](https://birds.roshnisubudhi.com/#pied-kingfisher) (*Ceryle rudis*) — first spotted 2026-01-25, Saul Kere · India · 1 sighting, 1 photo. A black-and-white kingfisher that hovers like a kestrel over water before diving straight down for fish.
 - [Pied Shag](https://birds.roshnisubudhi.com/#pied-shag) (*Phalacrocorax varius*) — first spotted 2026-10-03, New Zealand · New Zealand · 1 sighting, 1 photo. A sleek black-and-white cormorant that nests in coastal trees and fishes in sheltered harbours. Roshni’s note: Locals call them ‘tree penguins’ because they look so much like penguins!
 - [Pied Wagtail](https://birds.roshnisubudhi.com/#pied-wagtail) (*Motacilla maderaspatensis*) — first spotted 2026-02-15, Olde Resort, Bengaluru · India · 2 sightings, 3 photos. A boldly pied wagtail with a white eyebrow, fond of rooftops, swimming pools and riverside rocks.
