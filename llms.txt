@@ -1,11 +1,11 @@
 # Life list of Roshni
 
-> Roshni’s bird life list: 143 species seen across India, New Zealand and Singapore, with sighting dates, places and her own photos. The site is a hand-painted, Monet-inspired gallery; every bird is drawn in code, so this file and birds.json are the easiest way to read the list.
+> Roshni’s bird life list: 144 species seen across India, New Zealand and Singapore, with sighting dates, places and her own photos. The site is a hand-painted, Monet-inspired gallery; every bird is drawn in code, so this file and birds.json are the easiest way to read the list.
 
-- Species seen: 143
-- By country: India 112, New Zealand 28, Singapore 4
-- Latest lifer: Clamorous Reed Warbler (2026-12-13, Bellandur Lake, Bengaluru)
-- Last updated: 2026-12-16
+- Species seen: 144
+- By country: India 113, New Zealand 28, Singapore 4
+- Latest lifer: Yellow-billed Babbler (2026-12-17, Saul Kere)
+- Last updated: 2026-12-17
 - Owner: Roshni Subudhi. Photos are hers; please credit and link if you quote or reuse them.
 
 ## Data
@@ -135,7 +135,7 @@ Name (scientific name) — first spotted date, place · countries · number of s
 - [River Tern](https://birds.roshnisubudhi.com/#river-tern) (*Sterna aurantia*) — first spotted 2026-11-21, Ranganathittu Bird Sanctuary · India · 1 sighting, 0 photos. A slender grey-and-white tern with a black cap and a bright yellow dagger of a bill, diving headfirst into rivers for fish.
 - [Rose-ringed Parakeet](https://birds.roshnisubudhi.com/#rose-ringed-parakeet) (*Psittacula krameri*) — first spotted 2026-11-21 · India · 1 sighting, 0 photos. A bright green, long-tailed parakeet with a red hooked bill; males wear a thin black-and-rose ring around the neck.
 - [Rosy Starling](https://birds.roshnisubudhi.com/#rosy-starling) (*Pastor roseus*) — first spotted 2026-02-22, Mullur Lake · India · 1 sighting, 1 photo. A winter visitor from Central Asia in pink and glossy black, arriving in huge, swirling flocks.
-- [Rufous Treepie](https://birds.roshnisubudhi.com/#rufous-treepie) (*Dendrocitta vagabunda*) — first spotted 2026-12-06, Vibhutipura Lake, Bengaluru · India · 1 sighting, 0 photos. A long-tailed member of the crow family with a sooty head, cinnamon body and grey-and-black tail, known for its loud, bell-like calls.
+- [Rufous Treepie](https://birds.roshnisubudhi.com/#rufous-treepie) (*Dendrocitta vagabunda*) — first spotted 2026-12-06, Vibhutipura Lake, Bengaluru · India · 2 sightings, 2 photos. A long-tailed member of the crow family with a sooty head, cinnamon body and grey-and-black tail, known for its loud, bell-like calls.
 - [Scaly-breasted Munia](https://birds.roshnisubudhi.com/#scaly-breasted-munia) (*Lonchura punctulata*) — first spotted 2026-06-30, Home balcony · India · 1 sighting, 3 photos. A small chocolate-brown finch whose white belly is patterned with dark scallops, like fish scales.
 - [Scarlet Minivet](https://birds.roshnisubudhi.com/#scarlet-minivet) (*Pericrocotus speciosus*) — first spotted 2026-06-27, Dandeli · India · 1 sighting, 2 photos. Flames in the canopy: males are scarlet and black, females yellow and grey, moving through treetops in bright flocks.
 - [Shikra](https://birds.roshnisubudhi.com/#shikra) (*Accipiter badius*) — first spotted 2026-06-30, Dandeli · India · 1 sighting, 2 photos. A small, fierce hawk with a grey back and finely barred chest that darts through trees to ambush lizards and birds. Roshni’s note: Saw one with a kill!
@@ -159,6 +159,7 @@ Name (scientific name) — first spotted date, place · countries · number of s
 - [Wire-tailed Swallow](https://birds.roshnisubudhi.com/#wire-tailed-swallow) (*Hirundo smithii*) — first spotted 2026-06-27, Dandeli · India · 1 sighting, 2 photos. A gleaming blue-and-white swallow with a chestnut cap and two impossibly fine wires for a tail.
 - [Wood Sandpiper](https://birds.roshnisubudhi.com/#wood-sandpiper) (*Tringa glareola*) — first spotted 2026-02-03, Saul Kere · India · 1 sighting, 3 photos. A delicate, spangled wader that migrates from Arctic Europe and Asia to spend the winter on India’s wetlands.
 - [Woolly-necked Stork](https://birds.roshnisubudhi.com/#woolly-necked-stork) (*Ciconia episcopus*) — first spotted 2026-06-26, Dandeli · India · 4 sightings, 2 photos. A dark stork with a fluffy white neck that looks like a woolly scarf, usually walking slowly through fields and grassland.
+- [Yellow-billed Babbler](https://birds.roshnisubudhi.com/#yellow-billed-babbler) (*Argya affinis*) — first spotted 2026-12-17, Saul Kere · India · 1 sighting, 1 photo. A noisy brown babbler of southern India and Sri Lanka with a pale crown and yellow bill. It moves in chattering family groups.
 - [Yellow-vented Bulbul](https://birds.roshnisubudhi.com/#yellow-vented-bulbul) (*Pycnonotus goiavier*) — first spotted 2026-08-15, Singapore · Singapore · 1 sighting, 1 photo. Singapore’s most familiar garden bird, a brown-and-white bulbul with a sunny yellow vent.
 - [Yellow-wattled Lapwing](https://birds.roshnisubudhi.com/#yellow-wattled-lapwing) (*Vanellus malabaricus*) — first spotted 2026-12-06, Vibhutipura Lake, Bengaluru · India · 1 sighting, 1 photo. A plover of dry open ground with a black cap and bright yellow facial wattles, often nesting on bare, stony earth.
 - [Zitting Cisticola](https://birds.roshnisubudhi.com/#zitting-cisticola) (*Cisticola juncidis*) — first spotted 2026-07-19 · India · 1 sighting, 0 photos. A tiny streaky warbler that zigzags over grassland calling ‘zit… zit… zit’ with each dip of its flight.
