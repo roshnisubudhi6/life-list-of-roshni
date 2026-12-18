@@ -1,18 +1,18 @@
 {
  "title": "Life list of Roshni",
  "url": "https://birds.roshnisubudhi.com/",
- "description": "Roshni’s bird life list: 144 species seen across India, New Zealand and Singapore, with sighting dates, places and her own photos.",
- "updated": "2026-12-17",
- "species_count": 144,
+ "description": "Roshni’s bird life list: 145 species seen across India, New Zealand and Singapore, with sighting dates, places and her own photos.",
+ "updated": "2026-12-18",
+ "species_count": 145,
  "species_by_country": {
-  "India": 113,
+  "India": 114,
   "New Zealand": 28,
   "Singapore": 4
  },
  "latest_lifer": {
-  "id": "yellow-billed-babbler",
-  "name": "Yellow-billed Babbler",
-  "date": "2026-12-17",
+  "id": "whiskered-tern",
+  "name": "Whiskered Tern",
+  "date": "2026-12-18",
   "place": "Saul Kere",
   "country": "India"
  },
@@ -527,7 +527,8 @@
     }
    ],
    "photos": [
-    "https://birds.roshnisubudhi.com/photos/blyths-reed-warbler-1.jpg"
+    "https://birds.roshnisubudhi.com/photos/blyths-reed-warbler-1.jpg",
+    "https://birds.roshnisubudhi.com/photos/blyths-reed-warbler-2.jpg"
    ]
   },
   {
@@ -3598,6 +3599,32 @@
    "photos": [
     "https://birds.roshnisubudhi.com/photos/western-yellow-wagtail-1.jpg",
     "https://birds.roshnisubudhi.com/photos/western-yellow-wagtail-2.jpg"
+   ]
+  },
+  {
+   "id": "whiskered-tern",
+   "url": "https://birds.roshnisubudhi.com/#whiskered-tern",
+   "name": "Whiskered Tern",
+   "scientific_name": "Chlidonias hybrida",
+   "description": "A small marsh tern with a black cap and white cheeks, hovering and dipping over ponds and paddies to pick insects and small fish from the surface.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2026-12-18",
+    "place": "Saul Kere",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2026-12-18",
+     "place": "Saul Kere",
+     "country": "India"
+    }
+   ],
+   "photos": [
+    "https://birds.roshnisubudhi.com/photos/whiskered-tern-1.jpg"
    ]
   },
   {

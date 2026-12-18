@@ -1,7 +1,7 @@
 {
  "notion_data_source": "collection://214f1a93-912c-80a2-aae6-000b48b907df",
  "notion_page": "214f1a93912c80f3b31ed87b37ad78d9",
- "last_sync": "2026-12-17",
+ "last_sync": "2026-12-18",
  "pages": {
   "3eef1a93912c80f7a668d764ed055260": {
    "notion_title": "Albatross",
@@ -1012,7 +1012,8 @@
    "notion_title": "Blyth's Reed Warbler",
    "bird_id": "blyths-reed-warbler",
    "photos_imported": [
-    "1000298340.jpg"
+    "1000298340.jpg",
+    "1000301880.jpg"
    ]
   },
   "42ff1a93912c80199749cc43d852578a": {
@@ -1063,6 +1064,17 @@
    "photos_imported": [
     "1000301493.jpg"
    ]
+  },
+  "43af1a93912c801d8b6bc0dcdb61ba70": {
+   "notion_title": "Whiskered Tern",
+   "bird_id": "whiskered-tern",
+   "photos_imported": [
+    "1000301890.jpg"
+   ]
+  },
+  "439f1a93912c809b81abde27faba89c9": {
+   "notion_title": "",
+   "skipped": "blank page"
   }
  }
 }
