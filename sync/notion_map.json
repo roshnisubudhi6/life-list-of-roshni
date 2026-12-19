@@ -1,7 +1,7 @@
 {
  "notion_data_source": "collection://214f1a93-912c-80a2-aae6-000b48b907df",
  "notion_page": "214f1a93912c80f3b31ed87b37ad78d9",
- "last_sync": "2026-12-18",
+ "last_sync": "2026-12-19",
  "pages": {
   "3eef1a93912c80f7a668d764ed055260": {
    "notion_title": "Albatross",
@@ -249,7 +249,8 @@
    "bird_id": "glossy-ibis",
    "photos_imported": [
     "1000110548.png",
-    "1000110549.png"
+    "1000110549.png",
+    "1000302138.jpg"
    ]
   },
   "214f1a93912c81a09c38e790b667b4f8": {
@@ -286,7 +287,8 @@
    "notion_title": "Grey-headed Swamphen (Purple Swamphen)",
    "bird_id": "grey-headed-swamphen",
    "photos_imported": [
-    "1000289652.jpg"
+    "1000289652.jpg",
+    "1000302127.jpg"
    ]
   },
   "3eff1a93912c8098be3dfaa5f8bf578d": {
@@ -934,7 +936,8 @@
    "notion_title": "Lesser whistling duck",
    "bird_id": "lesser-whistling-duck",
    "photos_imported": [
-    "1000295478.jpg"
+    "1000295478.jpg",
+    "1000302103.jpg"
    ]
   },
   "427f1a93912c803a85ebd4490f176810": {
@@ -1075,6 +1078,20 @@
   "439f1a93912c809b81abde27faba89c9": {
    "notion_title": "",
    "skipped": "blank page"
+  },
+  "43bf1a93912c80e5a525ffc9d61fecd3": {
+   "notion_title": "Cotton Pygmy Goose",
+   "bird_id": "cotton-pygmy-goose",
+   "photos_imported": [
+    "1000302137.jpg"
+   ]
+  },
+  "43bf1a93912c80179277e7e0171d0130": {
+   "notion_title": "Northern Shoveler",
+   "bird_id": "northern-shoveler",
+   "photos_imported": [
+    "1000302134.jpg"
+   ]
   }
  }
 }
