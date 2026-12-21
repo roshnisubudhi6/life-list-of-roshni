@@ -1,11 +1,11 @@
 # Life list of Roshni
 
-> Roshni’s bird life list: 148 species seen across India, New Zealand and Singapore, with sighting dates, places and her own photos. The site is a hand-painted, Monet-inspired gallery; every bird is drawn in code, so this file and birds.json are the easiest way to read the list.
+> Roshni’s bird life list: 149 species seen across India, New Zealand and Singapore, with sighting dates, places and her own photos. The site is a hand-painted, Monet-inspired gallery; every bird is drawn in code, so this file and birds.json are the easiest way to read the list.
 
-- Species seen: 148
-- By country: India 117, New Zealand 28, Singapore 4
-- Latest lifer: Cotton Pygmy Goose (2026-12-19, Doddakallasandra Lake, Bengaluru)
-- Last updated: 2026-12-19
+- Species seen: 149
+- By country: India 118, New Zealand 28, Singapore 4
+- Latest lifer: Blue-faced Malkoha (2026-12-21, Saul Kere)
+- Last updated: 2026-12-21
 - Owner: Roshni Subudhi. Photos are hers; please credit and link if you quote or reuse them.
 
 ## Data
@@ -37,6 +37,7 @@ Name (scientific name) — first spotted date, place · countries · number of s
 - [Black-headed Ibis](https://birds.roshnisubudhi.com/#black-headed-ibis) (*Threskiornis melanocephalus*) — first spotted 2025-06-16, Kaikondrahalli Lake, Sarjapur Road · India · 1 sighting, 1 photo. A white ibis with a bare black head and neck and a long down-curved bill, often probing paddy fields and lake edges in small flocks. Roshni’s note: Black neck and head; the down-curved beak and legs are black too. Though called a wetland species, it forages in all sorts of natural and man-made habitats, and nests only during the rainy season.
 - [Black-hooded Oriole](https://birds.roshnisubudhi.com/#black-hooded-oriole) (*Oriolus xanthornus*) — first spotted 2026-02-18, Mayfair, Bhubaneswar · India · 1 sighting, 0 photos. A brilliant golden bird with a jet-black hood and a pink bill; its liquid whistles carry through leafy gardens. Roshni’s note: Spotted twice in Mayfair.
 - [Black-winged Stilt](https://birds.roshnisubudhi.com/#black-winged-stilt) (*Himantopus himantopus*) — first spotted 2025-12-12, Saul Kere, Bengaluru · India · 1 sighting, 2 photos. An elegant black-and-white wader on absurdly long pink legs, which trail far behind its tail in flight.
+- [Blue-faced Malkoha](https://birds.roshnisubudhi.com/#blue-faced-malkoha) (*Phaenicophaeus viridirostris*) — first spotted 2026-12-21, Saul Kere · India · 1 sighting, 1 photo. A shy, dark grey-green cuckoo of southern India and Sri Lanka, with a bright blue patch around the eye, an apple-green bill and a long white-tipped tail. Unlike many cuckoos, it builds its own nest and raises its own chicks.
 - [Blue-tailed Bee-eater](https://birds.roshnisubudhi.com/#blue-tailed-bee-eater) (*Merops philippinus*) — first spotted 2026-11-22, Kukkarahalli Lake, Mysore · India · 1 sighting, 1 photo. A slim green bee-eater with a chestnut throat and a sky-blue rump and tail, hawking dragonflies over water in graceful loops.
 - [Blyth's Reed Warbler](https://birds.roshnisubudhi.com/#blyths-reed-warbler) (*Acrocephalus dumetorum*) — first spotted 2026-12-07, Saul Kere · India · 1 sighting, 2 photos. A plain olive-brown winter visitor from Central Asia that skulks through bushes and trees, best known by its steady ‘tchak’ call.
 - [Brahminy Kite](https://birds.roshnisubudhi.com/#brahminy-kite) (*Haliastur indus*) — first spotted 2025-12-13, Lalbagh Botanical Garden · India · 1 sighting, 3 photos. A handsome chestnut raptor with a clean white head and breast, sacred to Vishnu and usually found near water.
