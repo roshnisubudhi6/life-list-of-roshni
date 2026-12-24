@@ -1,19 +1,19 @@
 {
  "title": "Life list of Roshni",
  "url": "https://birds.roshnisubudhi.com/",
- "description": "Roshni’s bird life list: 149 species seen across India, New Zealand and Singapore, with sighting dates, places and her own photos.",
- "updated": "2026-12-21",
- "species_count": 149,
+ "description": "Roshni’s bird life list: 150 species seen across India, New Zealand and Singapore, with sighting dates, places and her own photos.",
+ "updated": "2026-12-24",
+ "species_count": 150,
  "species_by_country": {
-  "India": 118,
+  "India": 119,
   "New Zealand": 28,
   "Singapore": 4
  },
  "latest_lifer": {
-  "id": "blue-faced-malkoha",
-  "name": "Blue-faced Malkoha",
-  "date": "2026-12-21",
-  "place": "Saul Kere",
+  "id": "white-wagtail",
+  "name": "White Wagtail",
+  "date": "2026-12-24",
+  "place": "Vibhutipura Lake, Bengaluru",
   "country": "India"
  },
  "fields": {
@@ -1307,13 +1307,19 @@
    ],
    "sightings": [
     {
+     "date": "2026-12-24",
+     "place": "Vibhutipura Lake, Bengaluru",
+     "country": "India"
+    },
+    {
      "date": "2026-11-21",
      "place": "Ranganathittu Bird Sanctuary",
      "country": "India"
     }
    ],
    "photos": [
-    "https://birds.roshnisubudhi.com/photos/eurasian-spoonbill-1.jpg"
+    "https://birds.roshnisubudhi.com/photos/eurasian-spoonbill-1.jpg",
+    "https://birds.roshnisubudhi.com/photos/eurasian-spoonbill-2.jpg"
    ]
   },
   {
@@ -1584,13 +1590,19 @@
    ],
    "sightings": [
     {
+     "date": "2026-12-24",
+     "place": "Vibhutipura Lake, Bengaluru",
+     "country": "India"
+    },
+    {
      "date": "2025-10-04",
      "place": "Chikmagalur",
      "country": "India"
     }
    ],
    "photos": [
-    "https://birds.roshnisubudhi.com/photos/grey-wagtail-1.jpg"
+    "https://birds.roshnisubudhi.com/photos/grey-wagtail-1.jpg",
+    "https://birds.roshnisubudhi.com/photos/grey-wagtail-2.jpg"
    ]
   },
   {
@@ -3758,6 +3770,30 @@
    ]
   },
   {
+   "id": "white-wagtail",
+   "url": "https://birds.roshnisubudhi.com/#white-wagtail",
+   "name": "White Wagtail",
+   "scientific_name": "Motacilla alba",
+   "description": "A dainty grey, black and white winter visitor with a clean white face, seen running along lake edges after insects with its long tail always wagging.",
+   "notes": "",
+   "first_spotted": {
+    "date": "2026-12-24",
+    "place": "Vibhutipura Lake, Bengaluru",
+    "country": "India"
+   },
+   "countries": [
+    "India"
+   ],
+   "sightings": [
+    {
+     "date": "2026-12-24",
+     "place": "Vibhutipura Lake, Bengaluru",
+     "country": "India"
+    }
+   ],
+   "photos": []
+  },
+  {
    "id": "white-browed-bulbul",
    "url": "https://birds.roshnisubudhi.com/#white-browed-bulbul",
    "name": "White-browed Bulbul",
@@ -4077,13 +4113,19 @@
    ],
    "sightings": [
     {
+     "date": "2026-12-24",
+     "place": "Vibhutipura Lake, Bengaluru",
+     "country": "India"
+    },
+    {
      "date": "2026-12-06",
      "place": "Vibhutipura Lake, Bengaluru",
      "country": "India"
     }
    ],
    "photos": [
-    "https://birds.roshnisubudhi.com/photos/yellow-wattled-lapwing-1.jpg"
+    "https://birds.roshnisubudhi.com/photos/yellow-wattled-lapwing-1.jpg",
+    "https://birds.roshnisubudhi.com/photos/yellow-wattled-lapwing-2.jpg"
    ]
   },
   {
