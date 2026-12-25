@@ -1,7 +1,7 @@
 {
  "notion_data_source": "collection://214f1a93-912c-80a2-aae6-000b48b907df",
  "notion_page": "214f1a93912c80f3b31ed87b37ad78d9",
- "last_sync": "2026-12-24",
+ "last_sync": "2026-12-25",
  "pages": {
   "3eef1a93912c80f7a668d764ed055260": {
    "notion_title": "Albatross",
@@ -273,7 +273,9 @@
    "notion_title": "Grey Heron",
    "bird_id": "grey-heron",
    "photos_imported": [
-    "1000110542.png"
+    "1000110542.png",
+    "1000303474.jpg",
+    "1000303475.jpg"
    ]
   },
   "282f1a93912c802c9b14d370c041f462": {
@@ -1119,6 +1121,14 @@
    "notion_title": "White Wagtail",
    "bird_id": "white-wagtail",
    "photos_imported": []
+  },
+  "441f1a93912c80959a49da2b3a59018c": {
+   "notion_title": "Gargeny",
+   "bird_id": "garganey",
+   "photos_imported": [
+    "1000303834.jpg",
+    "1000303836.jpg"
+   ]
   }
  }
 }
