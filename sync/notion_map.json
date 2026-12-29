@@ -1,7 +1,7 @@
 {
  "notion_data_source": "collection://214f1a93-912c-80a2-aae6-000b48b907df",
  "notion_page": "214f1a93912c80f3b31ed87b37ad78d9",
- "last_sync": "2026-12-26",
+ "last_sync": "2026-12-29",
  "pages": {
   "3eef1a93912c80f7a668d764ed055260": {
    "notion_title": "Albatross",
@@ -1131,6 +1131,15 @@
    "photos_imported": [
     "1000303834.jpg",
     "1000303836.jpg"
+   ]
+  },
+  "445f1a93912c803dbe30e5f0afa77917": {
+   "notion_title": "Gull-billed Tern",
+   "bird_id": "gull-billed-tern",
+   "photos_imported": [
+    "1000305166.jpg",
+    "1000305168.jpg",
+    "1000305167.jpg"
    ]
   }
  }
